@@ -1,0 +1,32 @@
+[
+ {
+  "sfx": "pop",
+  "t": 5.267,
+  "gain_db": -2
+ },
+ {
+  "sfx": "pop",
+  "t": 5.767,
+  "gain_db": -2
+ },
+ {
+  "sfx": "pop",
+  "t": 6.333,
+  "gain_db": -2
+ },
+ {
+  "sfx": "card_flip",
+  "t": 7.167,
+  "gain_db": 0.0
+ },
+ {
+  "sfx": "shrug_boing",
+  "t": 8.767,
+  "gain_db": -6
+ },
+ {
+  "sfx": "tv_hum",
+  "t": 0.0,
+  "gain_db": -18
+ }
+]

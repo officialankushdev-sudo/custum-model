@@ -1,0 +1,27 @@
+[
+ {
+  "sfx": "scribble",
+  "t": 0.3,
+  "gain_db": -8
+ },
+ {
+  "sfx": "pop",
+  "t": 1.433,
+  "gain_db": -6
+ },
+ {
+  "sfx": "pop",
+  "t": 2.033,
+  "gain_db": -6
+ },
+ {
+  "sfx": "warm_shimmer",
+  "t": 3.133,
+  "gain_db": -6
+ },
+ {
+  "sfx": "stamp_slam",
+  "t": 7.933,
+  "gain_db": 0.0
+ }
+]

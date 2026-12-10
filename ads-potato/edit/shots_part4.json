@@ -1,0 +1,37 @@
+[
+ {
+  "id": "shot4a",
+  "f0": 1,
+  "f1": 70,
+  "still": 65,
+  "desc": "Map of India: hundreds of shop lights pop on"
+ },
+ {
+  "id": "shot4b",
+  "f0": 71,
+  "f1": 164,
+  "still": 159,
+  "desc": "TV: CADBURY SRK-MY-AD placeholder; heart fills coral; trophy"
+ },
+ {
+  "id": "shot4c",
+  "f0": 165,
+  "f1": 240,
+  "still": 235,
+  "desc": "Split screen: COKE replaced people / CADBURY helped people"
+ },
+ {
+  "id": "shot4d",
+  "f0": 241,
+  "f1": 315,
+  "still": 288,
+  "desc": "Wink + [COKE] [CADBURY] buttons"
+ },
+ {
+  "id": "shot4e",
+  "f0": 304,
+  "f1": 315,
+  "still": 312,
+  "desc": "Last frame: the empty heart again (loops to the start)"
+ }
+]

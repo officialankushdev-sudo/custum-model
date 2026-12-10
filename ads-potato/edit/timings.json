@@ -1,0 +1,343 @@
+{
+ "part_len": 10.5,
+ "voice": "af_heart",
+ "parts": {
+  "1": {
+   "lines": [
+    {
+     "say": "Wait!",
+     "start": 5.05,
+     "end": 5.553,
+     "chunks": [
+      {
+       "text": "*WAIT!*",
+       "start": 5.05,
+       "end": 5.553
+      }
+     ]
+    },
+    {
+     "say": "Why do AI ads feel so",
+     "start": 5.733,
+     "end": 7.261,
+     "chunks": [
+      {
+       "text": "Why do AI ads",
+       "start": 5.733,
+       "end": 6.752
+      },
+      {
+       "text": "feel so",
+       "start": 6.752,
+       "end": 7.261
+      }
+     ]
+    },
+    {
+     "say": "empty?",
+     "start": 7.561,
+     "end": 8.148,
+     "chunks": [
+      {
+       "text": "*EMPTY?*",
+       "start": 7.561,
+       "end": 8.148
+      }
+     ]
+    }
+   ],
+   "vo_end": 8.148,
+   "length": 10.5
+  },
+  "2": {
+   "lines": [
+    {
+     "say": "Christmas, twenty twenty-four.",
+     "start": 0.25,
+     "end": 1.702,
+     "chunks": [
+      {
+       "text": "Christmas *2024*",
+       "start": 0.25,
+       "end": 1.702
+      }
+     ]
+    },
+    {
+     "say": "Coca-Cola remade its most famous ad with AI.",
+     "start": 1.822,
+     "end": 4.35,
+     "chunks": [
+      {
+       "text": "Coca-Cola remade",
+       "start": 1.822,
+       "end": 2.989
+      },
+      {
+       "text": "its most famous ad",
+       "start": 2.989,
+       "end": 3.961
+      },
+      {
+       "text": "with *AI*",
+       "start": 3.961,
+       "end": 4.35
+      }
+     ]
+    },
+    {
+     "say": "People called it creepy.",
+     "start": 4.47,
+     "end": 5.652,
+     "chunks": [
+      {
+       "text": "People called it",
+       "start": 4.47,
+       "end": 5.258
+      },
+      {
+       "text": "*creepy.*",
+       "start": 5.258,
+       "end": 5.652
+      }
+     ]
+    },
+    {
+     "say": "Fake.",
+     "start": 5.752,
+     "end": 6.247,
+     "chunks": [
+      {
+       "text": "*Fake.*",
+       "start": 5.752,
+       "end": 6.247
+      }
+     ]
+    },
+    {
+     "say": "Soulless.",
+     "start": 6.347,
+     "end": 6.935,
+     "chunks": [
+      {
+       "text": "*Soulless.*",
+       "start": 6.347,
+       "end": 6.935
+      }
+     ]
+    },
+    {
+     "say": "Then came better AI.",
+     "start": 7.115,
+     "end": 8.274,
+     "chunks": [
+      {
+       "text": "Then came",
+       "start": 7.115,
+       "end": 7.579
+      },
+      {
+       "text": "better AI.",
+       "start": 7.579,
+       "end": 8.274
+      }
+     ]
+    },
+    {
+     "say": "People still felt nothing.",
+     "start": 8.574,
+     "end": 9.85,
+     "chunks": [
+      {
+       "text": "People still felt",
+       "start": 8.574,
+       "end": 9.339
+      },
+      {
+       "text": "*nothing.*",
+       "start": 9.339,
+       "end": 9.85
+      }
+     ]
+    }
+   ],
+   "vo_end": 9.85,
+   "length": 10.5
+  },
+  "3": {
+   "lines": [
+    {
+     "say": "Scientists found AI ads leave a weaker memory.",
+     "start": 0.25,
+     "end": 2.998,
+     "chunks": [
+      {
+       "text": "Scientists found",
+       "start": 0.25,
+       "end": 0.937
+      },
+      {
+       "text": "AI ads leave a",
+       "start": 0.937,
+       "end": 1.853
+      },
+      {
+       "text": "*weaker memory.*",
+       "start": 1.853,
+       "end": 2.998
+      }
+     ]
+    },
+    {
+     "say": "Because ads work when they remind you of something real.",
+     "start": 3.138,
+     "end": 5.887,
+     "chunks": [
+      {
+       "text": "Because ads work",
+       "start": 3.138,
+       "end": 3.923
+      },
+      {
+       "text": "when they remind you",
+       "start": 3.923,
+       "end": 4.905
+      },
+      {
+       "text": "of something *real.*",
+       "start": 4.905,
+       "end": 5.887
+      }
+     ]
+    },
+    {
+     "say": "So this Christmas, Coke went back to real people.",
+     "start": 6.187,
+     "end": 8.688,
+     "chunks": [
+      {
+       "text": "So this Christmas,",
+       "start": 6.187,
+       "end": 7.187
+      },
+      {
+       "text": "Coke went back",
+       "start": 7.187,
+       "end": 7.938
+      },
+      {
+       "text": "to *real people.*",
+       "start": 7.938,
+       "end": 8.688
+      }
+     ]
+    }
+   ],
+   "vo_end": 8.688,
+   "length": 10.5
+  },
+  "4": {
+   "lines": [
+    {
+     "say": "Cadbury used AI too, for thousands of local shops.",
+     "start": 0.25,
+     "end": 3.566,
+     "chunks": [
+      {
+       "text": "Cadbury used AI too,",
+       "start": 0.25,
+       "end": 1.908
+      },
+      {
+       "text": "for thousands of",
+       "start": 1.908,
+       "end": 2.856
+      },
+      {
+       "text": "*local shops.*",
+       "start": 2.856,
+       "end": 3.566
+      }
+     ]
+    },
+    {
+     "say": "It won at Can.",
+     "start": 3.666,
+     "end": 4.476,
+     "chunks": [
+      {
+       "text": "It won at *Cannes.*",
+       "start": 3.666,
+       "end": 4.476
+      }
+     ]
+    },
+    {
+     "say": "The difference?",
+     "start": 4.616,
+     "end": 5.314,
+     "chunks": [
+      {
+       "text": "The difference?",
+       "start": 4.616,
+       "end": 5.314
+      }
+     ]
+    },
+    {
+     "say": "Coke replaced people.",
+     "start": 5.594,
+     "end": 6.723,
+     "chunks": [
+      {
+       "text": "Coke *replaced*",
+       "start": 5.594,
+       "end": 6.497
+      },
+      {
+       "text": "people.",
+       "start": 6.497,
+       "end": 6.723
+      }
+     ]
+    },
+    {
+     "say": "Cadbury helped them.",
+     "start": 6.823,
+     "end": 7.822,
+     "chunks": [
+      {
+       "text": "Cadbury *helped*",
+       "start": 6.823,
+       "end": 7.656
+      },
+      {
+       "text": "them.",
+       "start": 7.656,
+       "end": 7.822
+      }
+     ]
+    },
+    {
+     "say": "Coke or Cadbury: who got it right?",
+     "start": 8.102,
+     "end": 10.051,
+     "chunks": [
+      {
+       "text": "Coke or Cadbury:",
+       "start": 8.102,
+       "end": 9.185
+      },
+      {
+       "text": "who got it *right?*",
+       "start": 9.185,
+       "end": 10.051
+      }
+     ]
+    }
+   ],
+   "vo_end": 10.051,
+   "length": 10.5
+  }
+ }
+}

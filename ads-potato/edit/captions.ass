@@ -1,0 +1,85 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Rounded Mplus 1c ExtraBold,90,&H00FFFFFF,&H00FFFFFF,&H00241A12,&H78241A12,0,0,0,0,100,100,1,0,1,3.2,5,5,60,60,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.05,0:00:05.71,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}WAIT!
+Dialogue: 1,0:00:05.05,0:00:05.71,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}WAIT!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.73,0:00:06.73,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Why do AI ads
+Dialogue: 1,0:00:05.73,0:00:06.73,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Why do AI ads
+Dialogue: 0,0:00:06.75,0:00:07.54,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}feel so
+Dialogue: 1,0:00:06.75,0:00:07.54,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}feel so
+Dialogue: 0,0:00:07.56,0:00:08.50,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}EMPTY?
+Dialogue: 1,0:00:07.56,0:00:08.50,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}EMPTY?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.75,0:00:12.30,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Christmas 2024
+Dialogue: 1,0:00:10.75,0:00:12.30,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Christmas {\c&H004F5AF0&}2024{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.32,0:00:13.47,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Coca-Cola remade
+Dialogue: 1,0:00:12.32,0:00:13.47,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Coca-Cola remade
+Dialogue: 0,0:00:13.49,0:00:14.44,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}its most famous ad
+Dialogue: 1,0:00:13.49,0:00:14.44,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}its most famous ad
+Dialogue: 0,0:00:14.46,0:00:14.95,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}with AI
+Dialogue: 1,0:00:14.46,0:00:14.95,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}with {\c&H004F5AF0&}AI{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.97,0:00:15.74,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}People called it
+Dialogue: 1,0:00:14.97,0:00:15.74,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}People called it
+Dialogue: 0,0:00:15.76,0:00:16.23,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}creepy.
+Dialogue: 1,0:00:15.76,0:00:16.23,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}creepy.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.25,0:00:16.83,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Fake.
+Dialogue: 1,0:00:16.25,0:00:16.83,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}Fake.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.85,0:00:17.60,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Soulless.
+Dialogue: 1,0:00:16.85,0:00:17.60,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}Soulless.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.62,0:00:18.06,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Then came
+Dialogue: 1,0:00:17.62,0:00:18.06,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Then came
+Dialogue: 0,0:00:18.08,0:00:19.05,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}better AI.
+Dialogue: 1,0:00:18.08,0:00:19.05,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}better AI.
+Dialogue: 0,0:00:19.07,0:00:19.82,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}People still felt
+Dialogue: 1,0:00:19.07,0:00:19.82,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}People still felt
+Dialogue: 0,0:00:19.84,0:00:20.70,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}nothing.
+Dialogue: 1,0:00:19.84,0:00:20.70,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}nothing.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.25,0:00:21.92,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Scientists found
+Dialogue: 1,0:00:21.25,0:00:21.92,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Scientists found
+Dialogue: 0,0:00:21.94,0:00:22.83,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}AI ads leave a
+Dialogue: 1,0:00:21.94,0:00:22.83,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}AI ads leave a
+Dialogue: 0,0:00:22.85,0:00:24.12,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}weaker memory.
+Dialogue: 1,0:00:22.85,0:00:24.12,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}weaker memory.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.14,0:00:24.90,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Because ads work
+Dialogue: 1,0:00:24.14,0:00:24.90,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Because ads work
+Dialogue: 0,0:00:24.92,0:00:25.88,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}when they remind you
+Dialogue: 1,0:00:24.92,0:00:25.88,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}when they remind you
+Dialogue: 0,0:00:25.90,0:00:27.17,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}of something real.
+Dialogue: 1,0:00:25.90,0:00:27.17,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}of something {\c&H004F5AF0&}real.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.19,0:00:28.17,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}So this Christmas,
+Dialogue: 1,0:00:27.19,0:00:28.17,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}So this Christmas,
+Dialogue: 0,0:00:28.19,0:00:28.92,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Coke went back
+Dialogue: 1,0:00:28.19,0:00:28.92,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Coke went back
+Dialogue: 0,0:00:28.94,0:00:30.04,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}to real people.
+Dialogue: 1,0:00:28.94,0:00:30.04,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}to {\c&H004F5AF0&}real people.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.75,0:00:33.39,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Cadbury used AI too,
+Dialogue: 1,0:00:31.75,0:00:33.39,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Cadbury used AI too,
+Dialogue: 0,0:00:33.41,0:00:34.34,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}for thousands of
+Dialogue: 1,0:00:33.41,0:00:34.34,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}for thousands of
+Dialogue: 0,0:00:34.36,0:00:35.15,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}local shops.
+Dialogue: 1,0:00:34.36,0:00:35.15,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H004F5AF0&}local shops.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.17,0:00:36.10,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}It won at Cannes.
+Dialogue: 1,0:00:35.17,0:00:36.10,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}It won at {\c&H004F5AF0&}Cannes.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.12,0:00:37.07,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}The difference?
+Dialogue: 1,0:00:36.12,0:00:37.07,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}The difference?
+Dialogue: 0,0:00:37.09,0:00:37.98,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Coke replaced
+Dialogue: 1,0:00:37.09,0:00:37.98,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Coke {\c&H004F5AF0&}replaced{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.00,0:00:38.30,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}people.
+Dialogue: 1,0:00:38.00,0:00:38.30,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}people.
+Dialogue: 0,0:00:38.32,0:00:39.14,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Cadbury helped
+Dialogue: 1,0:00:38.32,0:00:39.14,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Cadbury {\c&H004F5AF0&}helped{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.16,0:00:39.58,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}them.
+Dialogue: 1,0:00:39.16,0:00:39.58,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}them.
+Dialogue: 0,0:00:39.60,0:00:40.66,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}Coke or Cadbury:
+Dialogue: 1,0:00:39.60,0:00:40.66,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}Coke or Cadbury:
+Dialogue: 0,0:00:40.68,0:00:41.90,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)\bord8\blur7\1a&HFF&\3c&H241A12&\3a&H60&\shad0}who got it right?
+Dialogue: 1,0:00:40.68,0:00:41.90,Cap,,0,0,0,,{\pos(540,1420)\an5\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}who got it {\c&H004F5AF0&}right?{\c&H00FFFFFF&}

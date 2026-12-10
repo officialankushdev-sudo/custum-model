@@ -1,0 +1,107 @@
+[
+ {
+  "sfx": "twinkle",
+  "t": 0.167,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 0.333,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 0.5,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 0.667,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 0.833,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 1.0,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 1.167,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 1.333,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 1.5,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 1.667,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 1.833,
+  "gain_db": -16
+ },
+ {
+  "sfx": "twinkle",
+  "t": 2.0,
+  "gain_db": -16
+ },
+ {
+  "sfx": "ding",
+  "t": 3.867,
+  "gain_db": 0.0
+ },
+ {
+  "sfx": "pop",
+  "t": 3.667,
+  "gain_db": -3
+ },
+ {
+  "sfx": "sparkle",
+  "t": 3.733,
+  "gain_db": -8
+ },
+ {
+  "sfx": "pop",
+  "t": 5.6,
+  "gain_db": -4
+ },
+ {
+  "sfx": "pop",
+  "t": 6.833,
+  "gain_db": -4
+ },
+ {
+  "sfx": "button_pop",
+  "t": 8.1,
+  "gain_db": -3
+ },
+ {
+  "sfx": "button_pop",
+  "t": 8.233,
+  "gain_db": -3
+ },
+ {
+  "sfx": "wink_ding",
+  "t": 9.4,
+  "gain_db": -4
+ },
+ {
+  "sfx": "pop",
+  "t": 10.133,
+  "gain_db": -4
+ }
+]

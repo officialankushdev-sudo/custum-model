@@ -1,0 +1,47 @@
+[
+ {
+  "sfx": "toss_swoosh",
+  "t": 1.033,
+  "gain_db": 0.0
+ },
+ {
+  "sfx": "knife_whoosh",
+  "t": 3.3,
+  "gain_db": 0.0
+ },
+ {
+  "sfx": "record_scratch",
+  "t": 4.467,
+  "gain_db": 0.0
+ },
+ {
+  "sfx": "pop",
+  "t": 7.567,
+  "gain_db": -3
+ },
+ {
+  "sfx": "pop",
+  "t": 7.7,
+  "gain_db": -6
+ },
+ {
+  "sfx": "title_whoosh",
+  "t": 8.067,
+  "gain_db": -4
+ },
+ {
+  "sfx": "land_thump",
+  "t": 8.567,
+  "gain_db": 0.0
+ },
+ {
+  "sfx": "pop",
+  "t": 8.833,
+  "gain_db": -4
+ },
+ {
+  "sfx": "pop",
+  "t": 8.933,
+  "gain_db": -6
+ }
+]

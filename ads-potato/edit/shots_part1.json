@@ -1,0 +1,37 @@
+[
+ {
+  "id": "shot1",
+  "f0": 1,
+  "f1": 89,
+  "still": 38,
+  "desc": "Kitchen; hands enter, left hand tosses the potato"
+ },
+ {
+  "id": "shot2",
+  "f0": 90,
+  "f1": 134,
+  "still": 118,
+  "desc": "Slow-mo spin, knife swings in"
+ },
+ {
+  "id": "shot3",
+  "f0": 135,
+  "f1": 149,
+  "still": 142,
+  "desc": "FREEZE: knife 2 cm away, eyes snap wide"
+ },
+ {
+  "id": "shot4",
+  "f0": 150,
+  "f1": 240,
+  "still": 238,
+  "desc": "Close-up: 'Wait! Why do AI ads feel so empty?'"
+ },
+ {
+  "id": "shot5",
+  "f0": 241,
+  "f1": 315,
+  "still": 300,
+  "desc": "Title card, potato lands, arms pop out"
+ }
+]

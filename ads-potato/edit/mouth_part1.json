@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "soundFile": "/home/user/custum-model/ads-potato/audio/vo/vo_part1.wav",
+    "duration": 10.50
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 5.07, "value": "X" },
+    { "start": 5.07, "end": 5.14, "value": "F" },
+    { "start": 5.14, "end": 5.21, "value": "C" },
+    { "start": 5.21, "end": 5.75, "value": "B" },
+    { "start": 5.75, "end": 5.82, "value": "F" },
+    { "start": 5.82, "end": 5.88, "value": "C" },
+    { "start": 5.88, "end": 6.23, "value": "F" },
+    { "start": 6.23, "end": 6.30, "value": "D" },
+    { "start": 6.30, "end": 6.65, "value": "B" },
+    { "start": 6.65, "end": 6.72, "value": "G" },
+    { "start": 6.72, "end": 7.00, "value": "B" },
+    { "start": 7.00, "end": 7.07, "value": "C" },
+    { "start": 7.07, "end": 7.21, "value": "B" },
+    { "start": 7.21, "end": 7.57, "value": "X" },
+    { "start": 7.57, "end": 7.65, "value": "C" },
+    { "start": 7.65, "end": 7.73, "value": "A" },
+    { "start": 7.73, "end": 8.11, "value": "B" },
+    { "start": 8.11, "end": 10.50, "value": "X" }
+  ]
+}

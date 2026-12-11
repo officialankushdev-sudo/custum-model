@@ -169,7 +169,8 @@ def knife(name="Knife"):
 def crt_tv(name="TV", screen_img=None, clip_name=None, credit=None):
     """Chunky retro CRT on little legs. Screen = placeholder image; if
     clips/<clip_name> exists it is used instead (drop-in replacement).
-    SCREEN_MODE=green renders a pure chroma-green screen for keying in an NLE."""
+    SCREEN_MODE=green renders a pure chroma-green screen for keying in an NLE;
+    SCREEN_MODE=placeholder_only ignores clips/ and always shows the placeholder."""
     root = P.empty(name)
     body = P.box(name + "Body", (4.2, 3.0, 3.4), loc=(0, 0, 2.05), mat=P.toon("TVBody", "tvbody", shadow="#A95744", mid="#E07E56"), bevel=0.42, segs=5)
     body.parent = root
@@ -180,7 +181,7 @@ def crt_tv(name="TV", screen_img=None, clip_name=None, credit=None):
     clip_path = os.path.join(CLIPS, clip_name) if clip_name else None
     if mode == "green":
         mat = P.flat("ScreenGreen", (0, 1, 0, 1), 1.0)
-    elif clip_path and os.path.exists(clip_path):
+    elif mode != "placeholder_only" and clip_path and os.path.exists(clip_path):
         mat, tex = P.image_mat("Screen_" + clip_name, clip_path, 1.0, movie=True)
         man = os.path.join(P.ROOT, "edit", "clips.json")
         if os.path.exists(man) and clip_name in json.load(open(man)):

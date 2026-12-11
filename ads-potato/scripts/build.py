@@ -644,7 +644,7 @@ def main():
             bpy.ops.render.render(write_still=True)
             print(f"STILL part{a.part} {it['id']} frame {it['still']} {time.time()-t:.1f}s", flush=True)
     if a.anim:
-        out = os.path.join(ROOT, "renders", f"part{a.part}")
+        out = os.environ.get("OUT_DIR") or os.path.join(ROOT, "renders", f"part{a.part}")
         os.makedirs(out, exist_ok=True)
         if a.frames:
             f0, f1 = map(int, a.frames.split("-"))

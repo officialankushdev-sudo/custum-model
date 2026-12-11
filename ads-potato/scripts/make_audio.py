@@ -224,7 +224,26 @@ def mix(music):
     duck = 10 ** (6 * (1 - np.clip(a * 3, 0, 1)) / 20)
     m *= duck
     fx *= 10 ** (-6 / 20)  # SFX sit under the voice
-    out = vo + fx + m
+    # real ad audio: quiet bed (~18 dB under the voice) while the clip is on the TV
+    ad = np.zeros(n)
+    man = os.path.join(ROOT, "edit", "clips.json")
+    for name, c in (json.load(open(man)).items() if os.path.exists(man) else []):
+        path = os.path.join(ROOT, "clips", name)
+        if not os.path.exists(path):
+            continue
+        tmp = "/tmp/_clipaudio.wav"
+        import subprocess
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", path, "-vn", "-ac", "1", "-ar", str(SR), tmp], check=True)
+        a, _ = sf.read(tmp)
+        L = int(((c["end_frame"] - c["start_frame"] + 1) / 30) * SR)
+        a = a[:L]
+        fd = int(0.25 * SR)
+        a[:fd] *= np.linspace(0, 1, fd); a[-fd:] *= np.linspace(1, 0, fd)
+        a = a / (10 ** (rms_db(a) / 20)) * 10 ** ((vo_db - 18) / 20)
+        i = int(((c["part"] - 1) * PART_LEN + c["part_t0"]) * SR)
+        a = a[: n - i]
+        ad[i:i + len(a)] += a
+    out = vo + fx + m + ad
     out = out / max(1e-9, np.max(np.abs(out))) * 0.93
     st = np.stack([out, out], 1).astype(np.float32)
     sf.write(os.path.join(ROOT, "audio", "mix_full.wav"), st, SR)

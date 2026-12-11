@@ -181,7 +181,11 @@ def crt_tv(name="TV", screen_img=None, clip_name=None, credit=None):
     if mode == "green":
         mat = P.flat("ScreenGreen", (0, 1, 0, 1), 1.0)
     elif clip_path and os.path.exists(clip_path):
-        mat, _ = P.image_mat("Screen_" + clip_name, clip_path, 1.0, movie=True)
+        mat, tex = P.image_mat("Screen_" + clip_name, clip_path, 1.0, movie=True)
+        man = os.path.join(P.ROOT, "edit", "clips.json")
+        if os.path.exists(man) and clip_name in json.load(open(man)):
+            tex.image_user.frame_start = json.load(open(man))[clip_name]["start_frame"]
+        tex.image_user.frame_offset = 0
     else:
         mat, _ = P.image_mat("Screen_" + (clip_name or "ph"), screen_img, 1.0)
     scr = P.plane(name + "Screen", 3.0, 2.25, loc=(-0.25, -1.62, 2.1), mat=mat, lines=False)

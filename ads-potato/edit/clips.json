@@ -1,0 +1,46 @@
+{
+ "coke_2026_live_action.mp4": {
+  "part": 3,
+  "start_frame": 185,
+  "end_frame": 315,
+  "part_t0": 6.133,
+  "sources": [
+   [
+    "coke_2026_joyful_sound.mp4",
+    5.5,
+    null
+   ]
+  ]
+ },
+ "cadbury_srk_my_ad.mp4": {
+  "part": 4,
+  "start_frame": 71,
+  "end_frame": 164,
+  "part_t0": 2.333,
+  "sources": [
+   [
+    "cadbury_not_just_a_cadbury_ad.mp4",
+    9.6,
+    null
+   ]
+  ]
+ },
+ "coke_ai_2024.mp4": {
+  "part": 2,
+  "start_frame": 1,
+  "end_frame": 315,
+  "part_t0": 0.0,
+  "sources": [
+   [
+    "coke_2024_secret_santa_ai.mp4",
+    37.3,
+    7.1
+   ],
+   [
+    "coke_2025_holidays_are_coming_ai.mp4",
+    12.0,
+    null
+   ]
+  ]
+ }
+}

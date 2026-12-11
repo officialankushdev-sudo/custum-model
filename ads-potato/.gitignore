@@ -1,3 +1,5 @@
 renders/
 __pycache__/
 *.blend1
+clips_src/
+clips/

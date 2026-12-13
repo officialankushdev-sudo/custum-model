@@ -1,0 +1,281 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    .badge {
+      position: absolute;
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 16px 38px rgba(80, 50, 200, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 34px;
+      color: #7b5cfa;
+    }
+    .badge svg {
+      width: 52px;
+      height: 52px;
+    }
+    #u-lines {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #u-chip {
+      position: absolute;
+      left: 465px;
+      top: 1235px;
+      width: 150px;
+      height: 150px;
+      border-radius: 38px;
+      background: linear-gradient(145deg, #8a6bff, #6a47f0);
+      box-shadow: 0 20px 44px rgba(100, 70, 230, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #u-chip svg {
+      width: 78px;
+      height: 78px;
+    }
+    #u-pulse {
+      position: absolute;
+      left: 465px;
+      top: 1235px;
+      width: 150px;
+      height: 150px;
+      border-radius: 38px;
+      border: 4px solid #7b5cfa;
+      opacity: 0;
+    }
+    .win {
+      position: absolute;
+      background: #fff;
+      border-radius: 30px;
+      box-shadow: 0 26px 60px rgba(80, 50, 200, 0.32);
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+    }
+    .win .hd {
+      height: 48px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding-left: 20px;
+      background: #f3efff;
+    }
+    .win .hd b {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      display: block;
+    }
+    .sk {
+      position: absolute;
+      left: 24px;
+      height: 16px;
+      border-radius: 8px;
+      background: #e6dfff;
+    }
+    #u-win {
+      left: 580px;
+      top: 1110px;
+      width: 400px;
+      height: 270px;
+    }
+    #u-btn {
+      position: absolute;
+      left: 24px;
+      top: 134px;
+      width: 200px;
+      height: 62px;
+      border-radius: 31px;
+      background: #7b5cfa;
+      color: #fff;
+      font-weight: 800;
+      font-size: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 22px rgba(123, 92, 250, 0.45);
+    }
+    #u-btn svg {
+      position: absolute;
+      width: 34px;
+      height: 34px;
+    }
+    #u-cur {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 46px;
+      height: 46px;
+    }
+    #u-cmp-l, #u-cmp-r {
+      top: 1190px;
+      width: 430px;
+      height: 250px;
+    }
+    #u-cmp-l { left: 70px; }
+    #u-cmp-r { left: 580px; background: linear-gradient(145deg, #8a6bff, #5f3fe0); }
+    .lab {
+      position: absolute;
+      left: 26px;
+      top: 62px;
+      font-weight: 800;
+      font-size: 28px;
+      letter-spacing: 0.14em;
+      color: #1b1840;
+    }
+    #u-cmp-r .lab { color: #fff; }
+    #u-neq {
+      position: absolute;
+      left: 478px;
+      top: 1253px;
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #f0408a, #c81a62);
+      box-shadow: 0 16px 36px rgba(200, 26, 98, 0.5);
+      color: #fff;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 900;
+      font-size: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .star {
+      position: absolute;
+    }
+    .star svg {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+
+  <div id="root" data-composition-id="ui" data-width="1080" data-height="1920">
+    <svg id="u-lines" class="clip" data-start="1.45" data-duration="1.0" data-track-index="0" viewBox="0 0 1080 1920" fill="none">
+      <path class="ln" d="M130 1250 C 260 1250 380 1310 540 1310" stroke="#7b5cfa" stroke-width="5" stroke-linecap="round" stroke-dasharray="520" />
+      <path class="ln" d="M330 1385 C 400 1385 450 1330 540 1310" stroke="#7b5cfa" stroke-width="5" stroke-linecap="round" stroke-dasharray="520" />
+      <path class="ln" d="M750 1385 C 680 1385 630 1330 540 1310" stroke="#7b5cfa" stroke-width="5" stroke-linecap="round" stroke-dasharray="520" />
+      <path class="ln" d="M950 1250 C 820 1250 700 1310 540 1310" stroke="#7b5cfa" stroke-width="5" stroke-linecap="round" stroke-dasharray="520" />
+    </svg>
+
+    <div id="u-b1" class="badge clip" data-layout-allow-overflow data-start="0.3" data-duration="2.15" data-track-index="1" style="left: 52px; top: 250px">&lt;/&gt;</div>
+    <div id="u-b2" class="badge clip" data-layout-allow-overflow data-start="0.3" data-duration="2.15" data-track-index="1" style="left: 924px; top: 200px">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#7b5cfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z" /></svg>
+    </div>
+    <div id="u-b3" class="badge clip" data-layout-allow-overflow data-start="0.3" data-duration="2.15" data-track-index="1" style="left: 36px; top: 760px">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#7b5cfa" stroke-width="2.2" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10.5 10.5 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0" /><circle cx="12" cy="19.5" r="1.3" fill="#7b5cfa" /></svg>
+    </div>
+    <div id="u-b4" class="badge clip" data-layout-allow-overflow data-start="0.3" data-duration="2.15" data-track-index="1" style="left: 940px; top: 700px">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#7b5cfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.5" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+    </div>
+
+    <div id="u-chip" class="clip" data-start="1.5" data-duration="0.95" data-track-index="2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" /><rect x="9.5" y="9.5" width="5" height="5" rx="1" /><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" /></svg>
+    </div>
+    <div id="u-pulse" class="clip" data-start="1.9" data-duration="0.55" data-track-index="3"></div>
+
+    <div id="u-win" class="win clip" data-start="0.3" data-duration="1.2" data-track-index="4">
+      <div class="hd"><b style="background: #ff6b6b"></b><b style="background: #ffc93c"></b><b style="background: #2ed3a5"></b></div>
+      <div class="sk" style="top: 76px; width: 250px"></div>
+      <div class="sk" style="top: 106px; width: 170px"></div>
+      <div id="u-btn">
+        <span id="u-btn-t">Open</span>
+        <svg id="u-btn-ok" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+      </div>
+      <svg id="u-cur" viewBox="0 0 24 24"><path d="M4 2.5v17l4.6-4.2 3.1 6.9 2.9-1.3-3-6.7H19z" fill="#1b1840" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" /></svg>
+    </div>
+
+    <div id="u-cmp-l" class="win clip" data-start="2.5" data-duration="1.45" data-track-index="5">
+      <div class="hd"><b style="background: #ff6b6b"></b><b style="background: #ffc93c"></b><b style="background: #2ed3a5"></b></div>
+      <div class="lab">USING</div>
+      <svg viewBox="0 0 24 24" style="position: absolute; right: 30px; top: 74px; width: 96px; height: 96px"><path d="M4 2.5v17l4.6-4.2 3.1 6.9 2.9-1.3-3-6.7H19z" fill="#1b1840" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" /></svg>
+      <div class="sk" style="top: 126px; width: 180px"></div>
+      <div class="sk" style="top: 158px; width: 120px"></div>
+    </div>
+    <div id="u-cmp-r" class="win clip" data-start="2.5" data-duration="1.45" data-track-index="5">
+      <div class="hd" style="background: rgba(255, 255, 255, 0.16)"><b style="background: #fff; opacity: 0.8"></b><b style="background: #fff; opacity: 0.55"></b><b style="background: #fff; opacity: 0.35"></b></div>
+      <div class="lab" style="font-size: 28px; letter-spacing: 0.04em">UNDERSTANDING</div>
+      <svg viewBox="0 0 160 90" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" style="position: absolute; left: 130px; top: 110px; width: 270px; height: 120px"><path d="M20 70 L70 25 L125 60 L145 20" opacity="0.8" /><circle cx="20" cy="70" r="9" fill="#ffc93c" stroke="none" /><circle cx="70" cy="25" r="9" fill="#fff" stroke="none" /><circle cx="125" cy="60" r="9" fill="#46c8ff" stroke="none" /><circle cx="145" cy="20" r="9" fill="#ff5ca8" stroke="none" /></svg>
+    </div>
+    <div id="u-neq" class="clip" data-start="2.85" data-duration="1.1" data-track-index="6">≠</div>
+
+    <div id="u-s1" class="star clip" data-layout-allow-overflow data-start="4.8" data-duration="1.03" data-track-index="7" style="left: 40px; top: 190px; width: 86px; height: 86px"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="#ffc93c" /></svg></div>
+    <div id="u-s2" class="star clip" data-layout-allow-overflow data-start="4.8" data-duration="1.03" data-track-index="7" style="left: 960px; top: 150px; width: 62px; height: 62px"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="#ff4fa0" /></svg></div>
+    <div id="u-s3" class="star clip" data-layout-allow-overflow data-start="4.8" data-duration="1.03" data-track-index="7" style="left: 972px; top: 780px; width: 92px; height: 92px"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="#fff" /></svg></div>
+    <div id="u-s4" class="star clip" data-layout-allow-overflow data-start="4.8" data-duration="1.03" data-track-index="7" style="left: 30px; top: 860px; width: 58px; height: 58px"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="#46c8ff" /></svg></div>
+    <div id="u-s5" class="star clip" data-layout-allow-overflow data-start="4.8" data-duration="1.03" data-track-index="7" style="left: 900px; top: 1080px; width: 70px; height: 70px"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="#ffc93c" /></svg></div>
+    <div id="u-s6" class="star clip" data-layout-allow-overflow data-start="4.8" data-duration="1.03" data-track-index="7" style="left: 120px; top: 1070px; width: 54px; height: 54px"><svg viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="#fff" /></svg></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const springIn = (sel, at, from = {}) =>
+      tl.fromTo(
+        sel,
+        { opacity: 0, scale: 0.55, filter: "blur(8px)", ...from },
+        { opacity: 1, scale: 1, x: 0, y: 0, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.15)" },
+        at,
+      );
+
+    // Beat 1: four icon badges pop around the video card.
+    ["#u-b1", "#u-b2", "#u-b3", "#u-b4"].forEach((s, i) => springIn(s, 0.3 + i * 0.09));
+
+    // Beat 1: app window with a cursor that clicks "Open".
+    tl.fromTo(
+      "#u-win",
+      { opacity: 0, y: 70, scale: 0.9, filter: "blur(8px)" },
+      { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.1)" },
+      0.3,
+    );
+    tl.set("#u-btn-ok", { opacity: 0, scale: 0.4 }, 0);
+    tl.fromTo("#u-cur", { x: 330, y: 70 }, { x: 150, y: 176, duration: 0.45, ease: "power3.inOut" }, 0.62);
+    tl.to("#u-cur", { scale: 0.86, duration: 0.07, ease: "power2.in" }, 1.04);
+    tl.to("#u-cur", { scale: 1, duration: 0.12, ease: "power2.out" }, 1.11);
+    tl.to("#u-btn", { scale: 0.94, backgroundColor: "#2ed3a5", duration: 0.07 }, 1.04);
+    tl.to("#u-btn", { scale: 1, duration: 0.14, ease: "power2.out" }, 1.11);
+    tl.to("#u-btn-t", { opacity: 0, duration: 0.08 }, 1.05);
+    tl.to("#u-btn-ok", { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, 1.08);
+    tl.to("#u-win", { opacity: 0, y: -24, scale: 0.95, filter: "blur(6px)", duration: 0.15, ease: "power3.in" }, 1.34);
+
+    // Beat 2: badges fly down into a tech graph; chip pops; lines draw.
+    tl.to("#u-b1", { x: 26, y: 948, duration: 0.55, ease: "power3.inOut" }, 1.42);
+    tl.to("#u-b3", { x: 242, y: 573, duration: 0.55, ease: "power3.inOut" }, 1.48);
+    tl.to("#u-b4", { x: -242, y: 633, duration: 0.55, ease: "power3.inOut" }, 1.54);
+    tl.to("#u-b2", { x: -26, y: 998, duration: 0.55, ease: "power3.inOut" }, 1.6);
+    tl.fromTo(
+      "#u-chip",
+      { opacity: 0, scale: 0.4, filter: "blur(8px)" },
+      { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "back.out(1.3)" },
+      1.5,
+    );
+    tl.fromTo("#u-lines .ln", { strokeDashoffset: 520 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", stagger: 0.06 }, 1.78);
+    tl.fromTo("#u-pulse", { scale: 1, opacity: 0.8 }, { scale: 1.7, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.95);
+    tl.to(["#u-b1", "#u-b2", "#u-b3", "#u-b4", "#u-chip", "#u-lines"], { opacity: 0, scale: 0.85, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, 2.33);
+
+    // Beat 3: two windows and the "not equal" badge.
+    tl.fromTo("#u-cmp-l", { opacity: 0, x: -160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.55, ease: "expo.out" }, 2.5);
+    tl.fromTo("#u-cmp-r", { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.55, ease: "expo.out" }, 2.58);
+    tl.fromTo("#u-neq", { opacity: 0, scale: 0.2, rotation: -40 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 2.88);
+    tl.to(["#u-cmp-l", "#u-cmp-r", "#u-neq"], { opacity: 0, y: 40, filter: "blur(6px)", duration: 0.15, ease: "power3.in" }, 3.78);
+
+    // Beat 5: stars burst around the card on "Imagine".
+    ["#u-s1", "#u-s2", "#u-s3", "#u-s4", "#u-s5", "#u-s6"].forEach((s, i) => {
+      tl.fromTo(s, { opacity: 0, scale: 0, rotation: -90 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, 4.82 + i * 0.05);
+    });
+
+    window.__timelines["ui"] = tl;
+  </script>
+</template>

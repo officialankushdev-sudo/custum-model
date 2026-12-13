@@ -1,0 +1,322 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+    }
+    .wash {
+      position: absolute;
+      inset: 0;
+      backdrop-filter: blur(30px) saturate(1.25);
+      -webkit-backdrop-filter: blur(30px) saturate(1.25);
+      background: linear-gradient(170deg, rgba(243, 236, 255, 0.56) 0%, rgba(222, 206, 255, 0.52) 52%, rgba(255, 216, 238, 0.5) 100%);
+      opacity: 0;
+    }
+    .sphere {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 26%, #ffffff 0%, #fbe4ff 14%, #e2c4ff 45%, #b296ff 82%, #9a7cf5 100%);
+      box-shadow: inset -26px -34px 70px rgba(110, 70, 220, 0.38), 0 46px 90px rgba(130, 90, 230, 0.32);
+    }
+    .panel {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.66);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      border-radius: 36px;
+      box-shadow: 0 50px 100px rgba(90, 60, 200, 0.34), inset 0 1.5px 0 #fff;
+      overflow: visible;
+    }
+    .ghost {
+      background: rgba(255, 255, 255, 0.4);
+    }
+    .hd {
+      position: absolute;
+      left: 36px;
+      right: 36px;
+      top: 26px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-weight: 800;
+      font-size: 34px;
+      color: #1b1840;
+    }
+    .logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, #8a6bff, #5f3fe0);
+    }
+    .dots {
+      margin-left: auto;
+      display: flex;
+      gap: 9px;
+    }
+    .dots b {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #d7cffa;
+      display: block;
+    }
+    .hnd {
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      background: #5b3df5;
+      border: 2px solid #fff;
+    }
+    /* Panel A rows */
+    .row {
+      position: absolute;
+      left: 36px;
+      right: 36px;
+      height: 124px;
+      border-radius: 26px;
+      background: rgba(255, 255, 255, 0.78);
+      box-shadow: 0 10px 26px rgba(110, 80, 220, 0.14);
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 0 28px;
+      font-weight: 700;
+      font-size: 36px;
+      color: #1b1840;
+    }
+    .ico {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: #efe9ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ico svg {
+      width: 38px;
+      height: 38px;
+    }
+    .tg {
+      margin-left: auto;
+      width: 104px;
+      height: 58px;
+      border-radius: 29px;
+      background: #d6d0ee;
+      position: relative;
+    }
+    .kn {
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(30, 20, 90, 0.25);
+    }
+    /* Panel B */
+    .crow {
+      position: absolute;
+      left: 36px;
+      width: 480px;
+      height: 104px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 10px 26px rgba(110, 80, 220, 0.14);
+    }
+    .cbox {
+      position: absolute;
+      left: 26px;
+      top: 29px;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      border: 3px solid #cfc6f5;
+      background: #fff;
+    }
+    .cbox svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .cbar {
+      position: absolute;
+      left: 96px;
+      height: 16px;
+      border-radius: 8px;
+      background: #e3dcfb;
+    }
+    .bars {
+      position: absolute;
+      left: 36px;
+      top: 488px;
+      width: 480px;
+      height: 230px;
+      display: flex;
+      align-items: flex-end;
+      gap: 20px;
+    }
+    .bars i {
+      display: block;
+      flex: 1;
+      border-radius: 14px 14px 6px 6px;
+      transform-origin: 50% 100%;
+    }
+    #g-ring {
+      position: absolute;
+      left: 570px;
+      top: 130px;
+      width: 260px;
+      height: 260px;
+    }
+    #g-pct {
+      position: absolute;
+      left: 570px;
+      top: 130px;
+      width: 260px;
+      height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 900;
+      font-size: 50px;
+      color: #1b1840;
+    }
+    #g-btn {
+      position: absolute;
+      left: 560px;
+      top: 440px;
+      width: 280px;
+      height: 84px;
+      border-radius: 42px;
+      background: linear-gradient(145deg, #8a6bff, #6a47f0);
+      box-shadow: 0 16px 34px rgba(106, 71, 240, 0.5);
+      color: #fff;
+      font-weight: 800;
+      font-size: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #g-cur {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 76px;
+      height: 76px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="glass" data-width="1080" data-height="1920">
+    <!-- Glass takeover A: "technology" -->
+    <div id="ga-wash" class="wash clip" data-start="1.4" data-duration="1.1" data-track-index="0"></div>
+    <div id="ga-s1" class="sphere clip" data-layout-allow-overflow data-start="1.4" data-duration="1.1" data-track-index="1" style="left: 780px; top: 250px; width: 300px; height: 300px"></div>
+    <div id="ga-s2" class="sphere clip" data-layout-allow-overflow data-start="1.4" data-duration="1.1" data-track-index="1" style="left: -110px; top: 900px; width: 340px; height: 340px"></div>
+    <div id="ga-b2" class="panel ghost clip" data-layout-allow-overflow data-start="1.4" data-duration="1.1" data-track-index="2" style="left: 310px; top: 250px; width: 700px; height: 820px"></div>
+    <div id="ga-b1" class="panel ghost clip" data-layout-allow-overflow data-start="1.4" data-duration="1.1" data-track-index="2" style="left: 250px; top: 290px; width: 700px; height: 820px"></div>
+    <div id="ga-p" class="panel clip" data-layout-allow-overflow data-start="1.4" data-duration="1.1" data-track-index="3" style="left: 190px; top: 330px; width: 700px; height: 820px">
+      <div class="hd"><div class="logo"></div>Tech setup<div class="dots"><b></b><b></b><b></b></div></div>
+      <div class="row" style="top: 120px">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6a47f0" stroke-width="2.2" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10.5 10.5 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0" /><circle cx="12" cy="19.5" r="1.3" fill="#6a47f0" /></svg></div>Wi-Fi<div class="tg"><div class="kn"></div></div>
+      </div>
+      <div class="row" style="top: 266px">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6a47f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z" /></svg></div>Cloud<div class="tg"><div class="kn"></div></div>
+      </div>
+      <div class="row" style="top: 412px">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6a47f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.5" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></div>Security<div class="tg"><div class="kn"></div></div>
+      </div>
+      <div class="row" style="top: 558px">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6a47f0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" /><rect x="9.5" y="9.5" width="5" height="5" rx="1" /><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" /></svg></div>AI<div class="tg"><div class="kn"></div></div>
+      </div>
+      <div class="hnd" style="left: -9px; top: -9px"></div><div class="hnd" style="right: -9px; top: -9px"></div><div class="hnd" style="left: -9px; bottom: -9px"></div><div class="hnd" style="right: -9px; bottom: -9px"></div>
+    </div>
+
+    <!-- Glass takeover B: "imagine" -->
+    <div id="gb-wash" class="wash clip" data-start="4.0" data-duration="1.83" data-track-index="0"></div>
+    <div id="gb-s1" class="sphere clip" data-layout-allow-overflow data-start="4.0" data-duration="1.83" data-track-index="1" style="left: -130px; top: 180px; width: 420px; height: 420px"></div>
+    <div id="gb-s2" class="sphere clip" data-layout-allow-overflow data-start="4.0" data-duration="1.83" data-track-index="1" style="left: 790px; top: 820px; width: 360px; height: 360px"></div>
+    <div id="gb-s3" class="sphere clip" data-layout-allow-overflow data-start="4.0" data-duration="1.83" data-track-index="1" style="left: 800px; top: 190px; width: 150px; height: 150px"></div>
+    <div id="gb-b1" class="panel ghost clip" data-layout-allow-overflow data-start="4.0" data-duration="1.83" data-track-index="2" style="left: 140px; top: 300px; width: 900px; height: 760px"></div>
+    <div id="gb-p" class="panel clip" data-layout-allow-overflow data-start="4.0" data-duration="1.83" data-track-index="3" style="left: 90px; top: 330px; width: 900px; height: 760px">
+      <div class="hd"><div class="logo"></div>Today<div class="dots"><b></b><b></b><b></b></div></div>
+      <div class="crow" style="top: 120px"><div class="cbox"><svg viewBox="0 0 46 46" fill="none"><path class="tk" d="M11 24l8 8 16-17" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="44" /></svg></div><div class="cbar" style="top: 44px; width: 250px"></div></div>
+      <div class="crow" style="top: 244px"><div class="cbox"><svg viewBox="0 0 46 46" fill="none"><path class="tk" d="M11 24l8 8 16-17" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="44" /></svg></div><div class="cbar" style="top: 44px; width: 310px"></div></div>
+      <div class="crow" style="top: 368px"><div class="cbox"><svg viewBox="0 0 46 46" fill="none"><path class="tk" d="M11 24l8 8 16-17" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="44" /></svg></div><div class="cbar" style="top: 44px; width: 200px"></div></div>
+      <div class="bars">
+        <i style="height: 90px; background: #b9a4ff"></i><i style="height: 140px; background: #8a6bff"></i><i style="height: 110px; background: #ff9cc8"></i><i style="height: 180px; background: #6a47f0"></i><i style="height: 150px; background: #b9a4ff"></i><i style="height: 215px; background: #ff5ca8"></i>
+      </div>
+      <svg id="g-ring" viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="100" stroke="#e5defb" stroke-width="22" /><circle id="g-arc" cx="130" cy="130" r="100" stroke="#6a47f0" stroke-width="22" stroke-linecap="round" stroke-dasharray="628" transform="rotate(-90 130 130)" /></svg>
+      <div id="g-pct">100%</div>
+      <div id="g-btn">Done</div>
+      <svg id="g-cur" viewBox="0 0 24 24"><path d="M4 2.5v17l4.6-4.2 3.1 6.9 2.9-1.3-3-6.7H19z" fill="#1b1840" stroke="#fff" stroke-width="1.5" stroke-linejoin="round" /></svg>
+      <div class="hnd" style="left: -9px; top: -9px"></div><div class="hnd" style="right: -9px; top: -9px"></div><div class="hnd" style="left: -9px; bottom: -9px"></div><div class="hnd" style="right: -9px; bottom: -9px"></div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const P = 1500;
+
+    // ---- A: frosted glass drops over the video, tilted stacked panels, toggles flip on ----
+    tl.fromTo("#ga-wash", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 1.4);
+    tl.fromTo(["#ga-s1", "#ga-s2"], { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.6, ease: "expo.out", stagger: 0.06 }, 1.42);
+    const stackIn = (sel, to, at) =>
+      tl.fromTo(
+        sel,
+        { opacity: 0, x: 170, rotationY: -54, rotationX: 6, transformPerspective: P },
+        { opacity: to, x: 0, rotationY: -16, rotationX: 6, transformPerspective: P, duration: 0.65, ease: "expo.out" },
+        at,
+      );
+    stackIn("#ga-b2", 0.32, 1.46);
+    stackIn("#ga-b1", 0.55, 1.5);
+    stackIn("#ga-p", 1, 1.54);
+    const tgs = document.querySelectorAll("#ga-p .tg");
+    const kns = document.querySelectorAll("#ga-p .kn");
+    tgs.forEach((t, i) => {
+      tl.to(t, { backgroundColor: "#6a47f0", duration: 0.16 }, 1.76 + i * 0.13);
+      tl.to(kns[i], { x: 46, duration: 0.16, ease: "power2.out" }, 1.76 + i * 0.13);
+    });
+    tl.to(["#ga-p", "#ga-b1", "#ga-b2"], { opacity: 0, x: -90, duration: 0.2, ease: "power3.in" }, 2.3);
+    tl.to(["#ga-s1", "#ga-s2"], { opacity: 0, scale: 0.8, duration: 0.2, ease: "power3.in" }, 2.3);
+    tl.to("#ga-wash", { opacity: 0, duration: 0.2, ease: "power2.in" }, 2.3);
+
+    // ---- B: payoff, a full dashboard completes itself ----
+    tl.fromTo("#gb-wash", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 4.0);
+    tl.fromTo(["#gb-s1", "#gb-s2", "#gb-s3"], { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.7, ease: "expo.out", stagger: 0.07 }, 4.02);
+    tl.fromTo(
+      "#gb-b1",
+      { opacity: 0, y: 140, rotationX: 32, rotationY: 20, transformPerspective: P },
+      { opacity: 0.5, y: 0, rotationX: 8, rotationY: -12, transformPerspective: P, duration: 0.7, ease: "expo.out" },
+      4.1,
+    );
+    tl.fromTo(
+      "#gb-p",
+      { opacity: 0, y: 140, rotationX: 32, rotationY: 20, transformPerspective: P },
+      { opacity: 1, y: 0, rotationX: 8, rotationY: -12, transformPerspective: P, duration: 0.7, ease: "expo.out" },
+      4.16,
+    );
+    const ticks = document.querySelectorAll("#gb-p .tk");
+    const boxes = document.querySelectorAll("#gb-p .cbox");
+    ticks.forEach((tk, i) => {
+      tl.set(tk, { strokeDashoffset: 44 }, 0);
+      tl.to(boxes[i], { backgroundColor: "#6a47f0", borderColor: "#6a47f0", duration: 0.14 }, 4.45 + i * 0.22);
+      tl.to(tk, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 4.47 + i * 0.22);
+    });
+    tl.fromTo("#gb-p .bars i", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "expo.out", stagger: 0.06 }, 4.4);
+    tl.set("#g-arc", { strokeDashoffset: 628 }, 0);
+    tl.to("#g-arc", { strokeDashoffset: 0, duration: 0.8, ease: "power2.inOut" }, 4.5);
+    tl.fromTo("#g-pct", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 4.55);
+    tl.fromTo("#g-btn", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.4)" }, 5.1);
+    tl.fromTo("#g-cur", { x: 860, y: 640, opacity: 0 }, { x: 740, y: 490, opacity: 1, duration: 0.4, ease: "power3.out" }, 5.1);
+    tl.to("#g-cur", { scale: 0.86, duration: 0.06, ease: "power2.in" }, 5.52);
+    tl.to("#g-cur", { scale: 1, duration: 0.12, ease: "power2.out" }, 5.58);
+    tl.to("#g-btn", { scale: 0.95, duration: 0.06, ease: "power2.in" }, 5.52);
+    tl.to("#g-btn", { scale: 1, duration: 0.14, ease: "power2.out" }, 5.58);
+
+    window.__timelines["glass"] = tl;
+  </script>
+</template>

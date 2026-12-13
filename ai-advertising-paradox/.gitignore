@@ -1,0 +1,9 @@
+# large / third-party media — rebuild with the scripts or use the delivered copies
+source/
+render/frames/
+render/out/
+audio/
+deliverables/*.mp4
+deliverables/stems/
+deliverables/motion_graphics_clips/
+deliverables/overlays_alpha/

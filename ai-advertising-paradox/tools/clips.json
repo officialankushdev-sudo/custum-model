@@ -1,0 +1,179 @@
+{
+ "sources": {
+  "coke2024_ai": {
+   "file": "source/coke2024_ai.mp4",
+   "label": "Coca-Cola, \"Secret Santa\" AI-generated holiday ad (2024)"
+  },
+  "coke2025_ai": {
+   "file": "source/coke2025_ai.mp4",
+   "label": "Coca-Cola, \"Holidays Are Coming\" AI-generated holiday ad (2025)"
+  },
+  "coke_human": {
+   "file": "source/coke_human.mp4",
+   "label": "Coca-Cola, \"The Joyful Sound of the Holidays\" live-action ad (human-made)"
+  },
+  "cadbury": {
+   "file": "source/cadbury.mp4",
+   "label": "Cadbury Celebrations, \"Not Just A Cadbury Ad\" featuring Shah Rukh Khan",
+   "crop": "1280:672:0:24"
+  }
+ },
+ "clips": {
+  "c24_bottle": {
+   "src": "coke2024_ai",
+   "in": 4.3,
+   "dur": 2.1,
+   "note": "Bottle with Coca-Cola logo, hand, red cooler"
+  },
+  "c24_trucks": {
+   "src": "coke2024_ai",
+   "in": 22.4,
+   "dur": 2.6,
+   "note": "Truck convoy through snowy forest"
+  },
+  "c24_bridge": {
+   "src": "coke2024_ai",
+   "in": 25.9,
+   "dur": 2.7,
+   "note": "Illuminated truck crossing bridge, logo visible"
+  },
+  "c24_town": {
+   "src": "coke2024_ai",
+   "in": 42.3,
+   "dur": 2.0,
+   "note": "Truck arriving in festive town"
+  },
+  "c24_faces": {
+   "src": "coke2024_ai",
+   "in": 51.0,
+   "dur": 2.0,
+   "note": "Smiling father and daughter (AI-generated people)"
+  },
+  "c24_disc": {
+   "src": "coke2024_ai",
+   "in": 69.3,
+   "dur": 2.3,
+   "note": "Truck rear, on-screen note '*Created by Real Magic AI'"
+  },
+  "c25_santa": {
+   "src": "coke2025_ai",
+   "in": 0.2,
+   "dur": 2.6,
+   "note": "Santa's hand, bottle, miniature village"
+  },
+  "c25_bear": {
+   "src": "coke2025_ai",
+   "in": 12.0,
+   "dur": 2.0,
+   "note": "Polar bear and cub"
+  },
+  "c25_truck": {
+   "src": "coke2025_ai",
+   "in": 22.0,
+   "dur": 2.8,
+   "note": "Coca-Cola truck through lit trees"
+  },
+  "c25_truck2": {
+   "src": "coke2025_ai",
+   "in": 37.0,
+   "dur": 1.7,
+   "note": "Truck close-up, convoy"
+  },
+  "c25_squirrel": {
+   "src": "coke2025_ai",
+   "in": 49.4,
+   "dur": 2.8,
+   "note": "Squirrels watch trucks through town"
+  },
+  "c25_puppies": {
+   "src": "coke2025_ai",
+   "in": 44.0,
+   "dur": 1.8,
+   "note": "Puppies at window"
+  },
+  "h_table": {
+   "src": "coke_human",
+   "in": 7.0,
+   "dur": 3.0,
+   "note": "Family around holiday table (live action)"
+  },
+  "h_hug": {
+   "src": "coke_human",
+   "in": 14.8,
+   "dur": 2.2,
+   "note": "Family embrace (live action)"
+  },
+  "h_bottle": {
+   "src": "coke_human",
+   "in": 26.5,
+   "dur": 3.0,
+   "note": "'Enjoy' end card with glass bottle"
+  },
+  "h_drink": {
+   "src": "coke_human",
+   "in": 1.2,
+   "dur": 1.6,
+   "note": "Cooler and drink in the park"
+  },
+  "cb_card": {
+   "src": "cadbury",
+   "in": 0.6,
+   "dur": 2.8,
+   "note": "Opening card: 'This is not just a Cadbury ad...'"
+  },
+  "cb_walk": {
+   "src": "cadbury",
+   "in": 4.0,
+   "dur": 3.4,
+   "note": "Shah Rukh Khan in doorway"
+  },
+  "cb_close": {
+   "src": "cadbury",
+   "in": 9.2,
+   "dur": 4.8,
+   "note": "Close-up, names 'Fashinova Emporium'"
+  },
+  "cb_seat": {
+   "src": "cadbury",
+   "in": 18.0,
+   "dur": 3.0,
+   "note": "Seated, names 'Empire Footwear'"
+  },
+  "cb_arms": {
+   "src": "cadbury",
+   "in": 24.2,
+   "dur": 2.6,
+   "note": "Arms raised, celebratory"
+  },
+  "cb_eye": {
+   "src": "cadbury",
+   "in": 38.0,
+   "dur": 3.0,
+   "note": "Names 'Heaven Eye Optician'"
+  },
+  "cb_sofa": {
+   "src": "cadbury",
+   "in": 43.2,
+   "dur": 3.0,
+   "note": "Sofa, names 'Siddhivinayak Electronics'"
+  },
+  "cb_kirana": {
+   "src": "cadbury",
+   "in": 53.8,
+   "dur": 3.0,
+   "note": "Names 'Roshan Kirana'"
+  },
+  "cb_box": {
+   "src": "cadbury",
+   "in": 57.85,
+   "dur": 1.45,
+   "note": "Cadbury Celebrations gift boxes"
+  },
+  "cb_hug": {
+   "src": "cadbury",
+   "in": 63.4,
+   "dur": 2.4,
+   "note": "Gifting Celebrations box, family"
+  }
+ }
+}

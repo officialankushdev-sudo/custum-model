@@ -1,0 +1,211 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    #c-panel {
+      position: absolute;
+      left: 96px;
+      top: 1352px;
+      width: 888px;
+      height: 336px;
+    }
+    #c-glass {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      border-radius: 44px;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(251, 246, 236, 0.2) 0%, rgba(251, 246, 236, 0.04) 55%, rgba(176, 123, 79, 0.18) 100%),
+        rgba(46, 27, 17, 0.58);
+      backdrop-filter: blur(26px) saturate(1.35);
+      -webkit-backdrop-filter: blur(26px) saturate(1.35);
+      border: 1.5px solid rgba(251, 246, 236, 0.38);
+      box-shadow:
+        0 36px 90px rgba(20, 10, 5, 0.55),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.5),
+        inset 0 -1.5px 0 rgba(255, 255, 255, 0.08);
+    }
+    #c-shine {
+      position: absolute;
+      top: -60px;
+      left: 0;
+      width: 200px;
+      height: 460px;
+      transform: skewX(-18deg);
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 244, 225, 0.34), rgba(255, 255, 255, 0));
+    }
+    .grp {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .kick {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 40px;
+      letter-spacing: 0.28em;
+      margin-right: -0.28em;
+      color: var(--brass, #e0b15a);
+      text-transform: uppercase;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .big {
+      font-family: "Playfair Display", serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #f4ebdd;
+      line-height: 0.98;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      text-shadow: 0 4px 26px rgba(0, 0, 0, 0.38);
+    }
+    .ital {
+      font-family: "Playfair Display", serif;
+      font-weight: 900;
+      font-style: italic;
+      text-transform: uppercase;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .l {
+      display: inline-block;
+    }
+    #c-g1-big { font-size: 132px; }
+    #c-g2-big { font-size: 108px; }
+    #c-g3-big { font-size: 118px; color: #f4ebdd; position: relative; }
+    #c-g3-ul {
+      position: absolute;
+      left: 4%;
+      right: 4%;
+      bottom: -6px;
+      height: 8px;
+      border-radius: 4px;
+      background: #ff5b1f;
+      transform-origin: 0% 50%;
+    }
+    #c-g3-things { font-size: 62px; color: #f4ebdd; margin-top: 14px; letter-spacing: 0.04em; }
+    #c-g4-big { font-size: 150px; }
+    #c-g4-this { font-size: 100px; color: #ff5b1f; margin-top: 4px; }
+  </style>
+
+  <div id="root" data-composition-id="caps" data-width="1080" data-height="1920">
+    <div id="c-panel" class="clip" data-start="0.1" data-duration="5.73" data-track-index="0">
+      <div id="c-glass" data-layout-allow-overflow><div id="c-shine"></div></div>
+
+      <div id="c-g1" class="grp clip" data-start="0.12" data-duration="1.33" data-track-index="1">
+        <div id="c-g1-kick" class="kick">Using a</div>
+        <div id="c-g1-big" class="big">Computer</div>
+      </div>
+
+      <div id="c-g2" class="grp clip" data-start="1.45" data-duration="1.05" data-track-index="1">
+        <div id="c-g2-kick" class="kick">and understanding</div>
+        <div id="c-g2-big" class="big" data-split="1">Technology</div>
+      </div>
+
+      <div id="c-g3" class="grp clip" data-start="2.5" data-duration="1.45" data-track-index="1">
+        <div id="c-g3-kick" class="kick">are two</div>
+        <div id="c-g3-big" class="big">Different<span id="c-g3-ul"></span></div>
+        <div id="c-g3-things" class="ital">things</div>
+      </div>
+
+      <div id="c-g4" class="grp clip" data-start="4.66" data-duration="1.17" data-track-index="1">
+        <div id="c-g4-big" class="big" data-split="1">Imagine</div>
+        <div id="c-g4-this" class="ital">this</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Split flagged words into letter spans (deterministic, build-time only).
+    document.querySelectorAll("[data-split]").forEach((el) => {
+      const txt = el.textContent;
+      el.textContent = "";
+      for (const ch of txt) {
+        const s = document.createElement("span");
+        s.className = "l";
+        s.textContent = ch;
+        el.appendChild(s);
+      }
+    });
+
+    const tl = gsap.timeline({ paused: true });
+    const blurIn = (sel, at, dur, from = 8) =>
+      tl.fromTo(sel, { opacity: 0, filter: `blur(${from}px)` }, { opacity: 1, filter: "blur(0px)", duration: dur, ease: "power4.out" }, at);
+    const blurOut = (sel, at) =>
+      tl.to(sel, { opacity: 0, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, at);
+    const sweep = (at) =>
+      tl.fromTo("#c-shine", { x: -320 }, { x: 1100, duration: 0.8, ease: "power2.inOut" }, at);
+
+    // Glass panel: arrive, leave for the pause before "Imagine", return as the payoff, hold to the end.
+    tl.fromTo(
+      "#c-glass",
+      { opacity: 0, y: 56, scale: 0.94, filter: "blur(10px)" },
+      { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" },
+      0.1,
+    );
+    tl.to("#c-glass", { opacity: 0, y: -20, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 3.8);
+    tl.fromTo(
+      "#c-glass",
+      { opacity: 0, y: 64, scale: 0.92, filter: "blur(12px)" },
+      { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.65, ease: "back.out(1.1)", immediateRender: false },
+      4.52,
+    );
+
+    // G1 "Using a COMPUTER": hero lands big.
+    blurIn("#c-g1-kick", 0.2, 0.16, 6);
+    tl.fromTo(
+      "#c-g1-big",
+      { opacity: 0, scale: 1.14, filter: "blur(10px)" },
+      { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" },
+      0.28,
+    );
+    blurOut("#c-g1", 1.33);
+    tl.set("#c-g1", { opacity: 0 }, 1.45);
+
+    // G2 "and understanding TECHNOLOGY": letters arrive one by one.
+    sweep(1.45);
+    blurIn("#c-g2-kick", 1.5, 0.14, 6);
+    tl.fromTo(
+      "#c-g2-big .l",
+      { opacity: 0.25, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.03 },
+      1.56,
+    );
+    blurOut("#c-g2", 2.38);
+    tl.set("#c-g2", { opacity: 0 }, 2.5);
+
+    // G3 "are two DIFFERENT things": ember word with underline.
+    sweep(2.5);
+    blurIn("#c-g3-kick", 2.5, 0.14, 6);
+    tl.fromTo(
+      "#c-g3-big",
+      { opacity: 0, filter: "blur(8px)", color: "#f4ebdd" },
+      { opacity: 1, filter: "blur(0px)", color: "#ff5b1f", duration: 0.2, ease: "power4.out" },
+      2.84,
+    );
+    tl.fromTo("#c-g3-ul", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "expo.out" }, 2.9);
+    blurIn("#c-g3-things", 3.24, 0.13, 6);
+    blurOut("#c-g3", 3.8);
+    tl.set("#c-g3", { opacity: 0 }, 3.95);
+
+    // G4 "IMAGINE this": the payoff, held to the last frame.
+    sweep(4.8);
+    tl.fromTo(
+      "#c-g4-big .l",
+      { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power3.out", stagger: 0.04 },
+      4.8,
+    );
+    blurIn("#c-g4-this", 5.2, 0.2, 8);
+
+    window.__timelines["caps"] = tl;
+  </script>
+</template>

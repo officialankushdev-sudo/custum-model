@@ -1,0 +1,5 @@
+**/.hyperframes/artifacts/
+**/node_modules/
+export/*.mp4
+reference/*
+!reference/.gitkeep

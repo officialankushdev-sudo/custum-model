@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1920">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --cream: #f4ebdd;
+        --ivory: #fbf6ec;
+        --espresso: #1e120c;
+        --coffee: #3a2216;
+        --mocha: #5a3a28;
+        --caramel: #b07b4f;
+        --ember: #ff5b1f;
+        --brass: #e0b15a;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--espresso);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--espresso);
+      }
+      #vwrap {
+        position: absolute;
+        inset: 0;
+        transform-origin: 50% 30%;
+      }
+      #footage {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+      #scrim {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 820px;
+        background: linear-gradient(
+          180deg,
+          rgba(30, 18, 12, 0) 0%,
+          rgba(30, 18, 12, 0.5) 42%,
+          rgba(30, 18, 12, 0.82) 100%
+        );
+        z-index: 1;
+      }
+      #fx,
+      #caps {
+        position: absolute;
+        inset: 0;
+      }
+      #fx {
+        z-index: 2;
+      }
+      #caps {
+        z-index: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-emey" id="root" data-composition-id="main" data-start="0" data-duration="5.83" data-width="1080" data-height="1920">
+      <div data-hf-id="hf-dx5d" id="vwrap">
+        <video data-color-grading="{&quot;preset&quot;:&quot;warm-daylight&quot;,&quot;intensity&quot;:0.8,&quot;adjust&quot;:{&quot;exposure&quot;:0.06,&quot;contrast&quot;:0.1,&quot;highlights&quot;:-0.06,&quot;shadows&quot;:0.08,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:0.18,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.06},&quot;details&quot;:{&quot;vignette&quot;:0.28,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0.12,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-l0ss" id="footage" class="clip" src="assets/intro.mp4" data-start="0" data-duration="5.83" data-track-index="0" data-has-audio="true"></video>
+      </div>
+      <div data-hf-id="hf-wmg9" id="scrim"></div>
+
+      <div data-hf-id="hf-v3k1" id="fx" data-composition-id="fx" data-composition-src="compositions/fx.html" data-start="0" data-duration="5.83" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-dr2l" id="caps" data-composition-id="caps" data-composition-src="compositions/caps.html" data-start="0" data-duration="5.83" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+
+      <audio data-hf-id="hf-rgu1" id="sfx-panel-in" src="assets/sfx/whoosh-short.mp3" data-start="0.1" data-duration="0.57" data-volume="0.45" data-track-index="3"></audio>
+      <audio data-hf-id="hf-aklr" id="sfx-g1-pop" src="assets/sfx/pop.mp3" data-start="0.34" data-duration="0.72" data-volume="0.4" data-track-index="4"></audio>
+      <audio data-hf-id="hf-an9p" id="sfx-g2-sweep" src="assets/sfx/whoosh-short.mp3" data-start="1.42" data-duration="0.57" data-volume="0.3" data-track-index="3"></audio>
+      <audio data-hf-id="hf-xeyl" id="sfx-g2-tech" src="assets/sfx/click-soft.mp3" data-start="1.56" data-duration="0.37" data-volume="0.4" data-track-index="4"></audio>
+      <audio data-hf-id="hf-egpf" id="sfx-g3-sparkle" src="assets/sfx/sparkle.mp3" data-start="2.86" data-duration="1.2" data-volume="0.3" data-track-index="3"></audio>
+      <audio data-hf-id="hf-qypq" id="sfx-g4-whoosh" src="assets/sfx/whoosh-cinematic.mp3" data-start="4.4" data-duration="0.6" data-volume="0.35" data-track-index="3"></audio>
+      <audio data-hf-id="hf-msu6" id="sfx-g4-hit" src="assets/sfx/impact-bass-1.mp3" data-start="4.8" data-duration="1.03" data-volume="0.5" data-track-index="4"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Punch-ins land on the emphasised words; no two zoom tweens overlap.
+      tl.fromTo("#vwrap", { scale: 1 }, { scale: 1.03, duration: 1.4, ease: "power1.inOut" }, 0);
+      tl.to("#vwrap", { scale: 1.065, duration: 0.45, ease: "power2.inOut" }, 1.5);
+      tl.to("#vwrap", { scale: 1.0, duration: 0.35, ease: "power2.inOut" }, 2.45);
+      tl.to("#vwrap", { scale: 1.06, duration: 0.5, ease: "power2.inOut" }, 2.8);
+      tl.to("#vwrap", { scale: 1.0, duration: 0.5, ease: "power2.inOut" }, 3.75);
+      tl.to("#vwrap", { scale: 1.06, duration: 1.1, ease: "power1.inOut" }, 4.7);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -2,3 +2,6 @@
 **/node_modules/
 reference/*
 !reference/.gitkeep
+export/work-*/
+export/.*hf-transaction*/
+**/.hyperframes/video-state.json*

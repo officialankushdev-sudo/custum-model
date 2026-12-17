@@ -1,0 +1,9 @@
+@font-face{font-family:Anton;src:url(assets/anton-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(assets/poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(assets/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:900;src:url(assets/poppins-latin-900-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:Poppins,sans-serif}
+.sub{position:absolute;filter:drop-shadow(0 30px 40px #000a)}
+.abs{position:absolute}
+.anton{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:.95}

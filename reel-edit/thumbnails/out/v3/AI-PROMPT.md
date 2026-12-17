@@ -82,3 +82,34 @@ no logos, no watermark. Keep all elements in the central 3:4 area.
 Negative: `people, face, photo, clutter, extra words, misspelled text, readable hidden word, neon overload, grunge, watermark, logo`
 
 Midjourney: `--ar 9:16 --style raw --stylize 100 --v 7`
+
+---
+
+# v3 prompt: clean flat palette (`master-clean-blurred.jpg` / `master-clean-revealed.jpg`)
+
+```
+Clean, flat, professional typographic poster, vertical 9:16 Instagram Reel cover, 1080x1920.
+No 3D, no shadows, no gradients, no people, no photos. Everything centered.
+Background: solid soft grey-white (#EEECE8).
+Font: one geometric sans family like Montserrat (Black for headlines, ExtraBold for list).
+
+Top center: a small flat brown (#6B4A2F) skeleton key icon, horizontal.
+Below it, two-line headline in Montserrat Black, deep green (#1F8A4C): "MASTER" / "THIS SKILL".
+A short thin brown divider line.
+
+Centered list, Montserrat ExtraBold, alternating black (#1C1C1C) and brown (#6B4A2F):
+"Coding", "Editing", "Design", "Marketing" — each crossed out with a thick
+solid red (#D7262E) strikethrough line.
+
+Bottom center: the word "LEARNING" in large Montserrat Black, deep green (#1F8A4C),
+[REVEALED] with a thick green underline bar beneath it.
+[BLURRED] heavily Gaussian-blurred so it is unreadable, with a flat green circle
+check-mark icon to its right.
+
+Minimal, editorial, lots of breathing room, high legibility, no extra text, no logo, no watermark.
+Keep all elements inside the central 3:4 area.
+```
+
+Negative: `3D, bevel, drop shadow, glow, gradient, texture, photo, people, emoji, extra words, misspelled text, watermark`
+
+Midjourney: `--ar 9:16 --style raw --stylize 30 --v 7` (choose the [REVEALED] or [BLURRED] line and delete the other)

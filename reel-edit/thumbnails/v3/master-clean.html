@@ -1,0 +1,31 @@
+<!doctype html><html><head><style>
+@font-face{font-family:Mont;font-weight:600;src:url(../assets/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Mont;font-weight:700;src:url(../assets/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(../assets/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Mont;font-weight:900;src:url(../assets/montserrat-latin-900-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+:root{--bg:#EEECE8;--ink:#1C1C1C;--brown:#6B4A2F;--green:#1F8A4C;--red:#D7262E}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Mont,sans-serif;color:var(--ink);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.key{width:250px;height:145px}
+.h{margin-top:26px;font-weight:900;font-size:128px;line-height:1;letter-spacing:-3px;color:var(--green)}
+.sub{margin-top:26px;font-weight:700;font-size:44px;letter-spacing:8px;color:var(--brown)}
+.rule{width:320px;height:6px;border-radius:3px;background:var(--brown);margin:56px 0 46px}
+.r{position:relative;width:max-content;margin:0 auto;font-weight:800;font-size:92px;letter-spacing:-2px;line-height:1.3;color:var(--brown)}
+.r:nth-child(odd){color:var(--ink)}
+.r::after{content:"";position:absolute;left:-16px;right:-16px;top:53%;height:12px;border-radius:6px;background:var(--red)}
+.win{margin-top:46px;display:flex;align-items:center;justify-content:center;gap:34px}
+.win b{font-weight:900;font-size:150px;letter-spacing:-4px;color:var(--green);line-height:1}
+.hide .win b{filter:blur(46px)}
+.ck{width:110px;height:110px;border-radius:50%;background:var(--green);position:relative;flex:none}
+.ck::after{content:"";position:absolute;left:36px;top:18px;width:28px;height:54px;border:solid var(--bg);border-width:0 15px 15px 0;transform:rotate(45deg)}
+.show .win{flex-direction:column;gap:18px}.show .ck{display:none}
+.show .ul{display:block}.ul{display:none;width:560px;height:14px;border-radius:7px;background:var(--green)}
+</style></head><body>
+<svg class="key" viewBox="0 0 190 110" fill="#6B4A2F"><path fill-rule="evenodd" d="M50,10 a45,45 0 1,0 0.1,0Z M50,35 a20,20 0 1,1 -0.1,0Z"/><rect x="88" y="46" width="100" height="18" rx="5"/><rect x="150" y="60" width="14" height="26" rx="3"/><rect x="172" y="60" width="14" height="36" rx="3"/></svg>
+<div class="h">MASTER<br>THIS SKILL</div>
+<div class="rule"></div>
+<div class="list"><div class="r">Coding</div><div class="r">Editing</div><div class="r">Design</div><div class="r">Marketing</div></div>
+<div class="win"><b>LEARNING</b><span class="ck"></span><span class="ul"></span></div>
+<script>document.body.className=location.search.includes('show')?'show':'hide'</script>
+</body></html>

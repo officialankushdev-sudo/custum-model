@@ -50,3 +50,35 @@ extra words, misspelled text, watermark, logo, border frame, busy background
 - AI models often misspell or blur the wrong word. Generate 4 options and pick the one where only the bottom word is blurred.
 - For the blur, it can help to ask for the word "LEARNING" first and then blur it in an editor. Many models refuse to draw unreadable text on purpose.
 - The coded version (`../../v3/master-list.html`) is pixel-exact. Use the AI version only if you want a different texture or style variation.
+
+---
+
+# v2 prompt: dark, 3D, high-contrast (`master-3d.jpg`)
+
+```
+Premium 3D-styled graphic design, vertical 9:16 Instagram Reel cover, 1080x1920, no people.
+Background: deep midnight indigo (#0A0D24) with a soft royal-blue spotlight glow behind the
+headline and a faint purple glow at the bottom, subtle dark vignette, smooth and clean.
+
+Top-left headline in a smooth, rounded, extra-bold geometric sans (like Poppins Black),
+with a short 3D extruded edge and a soft drop shadow:
+line 1 "MASTER" in glossy white, line 2 "THIS SKILL" in warm glowing gold (#FFC93C).
+Top-right: a glossy 3D gold skeleton key, metallic gradient with highlights, tilted
+diagonally, casting a soft shadow and a faint gold glow.
+Thin gold gradient divider line below the headline.
+
+Left-aligned list in muted lavender-grey (#7E84B3), large bold rounded sans,
+each word crossed out with a glowing red-coral (#FF2E4D) strike line:
+"Coding" / "Editing" / "Design" / "Marketing".
+
+Bottom: a frosted-glass rounded rectangle (glassmorphism, white border, soft inner
+highlight) hiding a glowing gold word behind it, completely unreadable, only a warm gold
+blur visible. To its right, a glossy 3D green check-mark badge (#22C55E) with a highlight.
+
+Clean, professional, high contrast, cinematic lighting, minimal, no extra text,
+no logos, no watermark. Keep all elements in the central 3:4 area.
+```
+
+Negative: `people, face, photo, clutter, extra words, misspelled text, readable hidden word, neon overload, grunge, watermark, logo`
+
+Midjourney: `--ar 9:16 --style raw --stylize 100 --v 7`

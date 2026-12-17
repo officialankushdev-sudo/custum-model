@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mont;font-weight:700;src:url(../assets/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(../assets/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Mont;font-weight:900;src:url(../assets/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:Play;font-weight:400;src:url(../assets/playfair-display-latin-400-normal.woff2)}
+@font-face{font-family:Play;font-weight:400;font-style:italic;src:url(../assets/playfair-display-latin-400-italic.woff2)}
+@font-face{font-family:Play;font-weight:900;src:url(../assets/playfair-display-latin-900-normal.woff2)}
+@font-face{font-family:Cav;font-weight:700;src:url(../assets/caveat-latin-700-normal.woff2)}
+@font-face{font-family:DM;font-weight:500;src:url(../assets/dm-sans-latin-500-normal.woff2)}
+@font-face{font-family:DM;font-weight:700;src:url(../assets/dm-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+:root{--bg:#EEECE8;--ink:#161616;--brown:#6B4A2F;--green:#1F8A4C;--red:#D7262E}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Mont,sans-serif}
+.wrap{position:absolute;left:110px;right:90px;top:50%;transform:translateY(-50%)}
+.x{position:relative;display:inline-block}
+.x::after{content:"";position:absolute;left:-10px;right:-10px;top:52%;height:9px;border-radius:5px;background:var(--red)}
+.b{color:var(--brown)}
+</style><style>
+body{font-family:DM,sans-serif}
+.top{font-weight:700;font-size:96px;letter-spacing:-3px;line-height:1}
+.sk{font-weight:700;font-size:300px;letter-spacing:-14px;line-height:.85;color:var(--green);margin:10px 0 0 -8px}
+.list{margin-top:80px}
+.li{display:flex;align-items:center;gap:40px;font-weight:500;font-size:82px;letter-spacing:-2px;line-height:1.38}
+.li:nth-child(even){color:var(--brown)}
+.cb{width:64px;height:64px;border:6px solid var(--brown);border-radius:14px;flex:none}
+.win{margin-top:36px;display:flex;align-items:center;gap:40px}
+.cbg{width:64px;height:64px;border-radius:14px;background:var(--green);position:relative;flex:none}
+.cbg::after{content:"";position:absolute;left:20px;top:6px;width:16px;height:34px;border:solid #fff;border-width:0 9px 9px 0;transform:rotate(45deg)}
+.lw{position:relative;font-weight:700;font-size:150px;letter-spacing:-6px;color:var(--green);line-height:1}
+.lw .s{-webkit-mask-image:linear-gradient(90deg,#000 35%,transparent 70%)}
+.lw .bl{position:absolute;inset:0;filter:blur(9px);-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 65%)}
+</style></head><body><div class="wrap">
+<div class="top">MASTER THIS</div><div class="sk">SKILL</div>
+<div class="list"><div class="li"><span class="cb"></span><span class="x">Coding</span></div><div class="li"><span class="cb"></span><span class="x">Editing</span></div><div class="li"><span class="cb"></span><span class="x">Design</span></div><div class="li"><span class="cb"></span><span class="x">Marketing</span></div></div>
+<div class="win"><span class="cbg"></span><div class="lw"><div class="s">LEARNING</div><div class="bl">LEARNING</div></div></div>
+</div></body></html>

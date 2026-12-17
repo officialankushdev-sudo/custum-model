@@ -12,3 +12,18 @@
 **A/B suggestion:** test V1 against V2 first, since they are the most different (curiosity vs. fear). Keep V4 for the New Year window.
 
 **Edit and re-render:** change the text in each `v*.html`, then run `NODE_PATH=$(npm root -g) node render.js` (it needs Playwright).
+
+---
+
+# Round 2: clean, minimal covers (`out/v2/`)
+
+These are flat and static: one idea each, at most 5 words, no cutouts, no mic in frame. Each was checked at real feed size (about 180 px wide) and inside the 3:4 profile-grid crop.
+
+| # | File | Style | Hook | The idea |
+|---|---|---|---|---|
+| 1 | `v1-faceless.jpg` | Faceless: product label | "YE SKILL · EXPIRY DATE: NEVER" | Treats a skill like a product with an expiry date, and this one never expires. A red stamp on cream stands out in a feed of faces. |
+| 2 | `v2-face.jpg` | Face: eyes-only close-up | "SEEKHNA SEEKHO." | A black-and-white strip of a direct stare (AI-upscaled from the original frame) between two words. Eye contact stops the scroll, and the two words are the whole video in Hinglish. |
+| 3 | `v3-list.jpg` | Unique: crossed-out list | Coding, Editing, Design, Marketing struck out; LEARNING ✓ | Readers get it in one glance: every skill changes, one survives. The provocation pulls in people from those fields. |
+| 4 | `v4-key.jpg` | Unique: one-symbol metaphor | "HAR SKILL KI MASTER KEY" | Learning how to learn unlocks every future skill. A single gold key on navy reads as premium. |
+
+Edit any `v2/*.html` file, then run `NODE_PATH=$(npm root -g) node render2.js`.

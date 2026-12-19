@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seller Lead Finder</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2230; --muted:#667085; --line:#e4e7ec; --accent:#2f5bea; --ok:#127a48; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:980px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  label { font-weight:600; font-size:13px; display:block; margin:0 0 6px; }
+  textarea, input[type=text] { width:100%; border:1px solid var(--line); border-radius:8px; padding:10px 12px; font:inherit; background:#fff; }
+  textarea { min-height:96px; resize:vertical; }
+  .row { display:grid; grid-template-columns:1fr; gap:14px; }
+  .actions { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:14px; }
+  button { border:0; border-radius:8px; padding:10px 18px; font:inherit; font-weight:600; cursor:pointer; background:var(--accent); color:#fff; }
+  button.secondary { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  button:disabled { opacity:.55; cursor:default; }
+  .hint { color:var(--muted); font-size:13px; }
+  #status { margin:16px 0 0; color:var(--muted); font-size:14px; min-height:20px; }
+  .lead { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-top:16px; }
+  .lead h2 { font-size:17px; margin:0 0 2px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:12px; word-break:break-all; }
+  .tag { display:inline-block; background:#eef2ff; color:#3538cd; border-radius:999px; padding:1px 9px; font-size:12px; font-weight:600; margin-right:6px; text-transform:capitalize; }
+  .grid { display:grid; grid-template-columns:140px 1fr; gap:8px 14px; }
+  .grid dt { color:var(--muted); font-size:13px; padding-top:2px; }
+  .grid dd { margin:0; word-break:break-word; }
+  .chip { display:inline-flex; gap:6px; align-items:center; border:1px solid var(--line); border-radius:8px; padding:3px 8px; margin:0 6px 6px 0; font-size:14px; }
+  .chip small { color:var(--muted); }
+  .chip button { padding:0 6px; font-size:12px; background:none; color:var(--accent); border:0; }
+  a { color:var(--accent); }
+  .note { background:#fff8e6; border:1px solid #f5dfa0; border-radius:8px; padding:8px 12px; margin-top:10px; font-size:14px; }
+  .none { color:var(--muted); }
+  .foot { color:var(--muted); font-size:12.5px; margin-top:26px; }
+  @media (min-width:720px) { .row { grid-template-columns:2fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Seller Lead Finder</h1>
+  <p class="sub">Paste product links from Amazon, Flipkart, Meesho, Myntra, Snapdeal and similar sites. The tool reads the seller's public details and searches the web for their phone number, email, website and social media.</p>
+
+  <div class="panel">
+    <div class="row">
+      <div>
+        <label for="urls">Product links (one per line)</label>
+        <textarea id="urls" placeholder="https://www.flipkart.com/.../p/itm...&#10;https://www.amazon.in/dp/B0...&#10;https://www.meesho.com/.../p/..."></textarea>
+      </div>
+      <div>
+        <label for="seller">Seller / brand name (optional)</label>
+        <input id="seller" type="text" placeholder="e.g. Jaidev Mal And Sons">
+        <p class="hint">Use this when a site blocks reading (Meesho often does). You can also search with just a name and no link.</p>
+        <label style="font-weight:400;margin-top:8px"><input id="quick" type="checkbox"> Quick mode (don't open websites)</label>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="go">Find seller details</button>
+      <button id="csv" class="secondary" disabled>Download CSV</button>
+      <button id="clear" class="secondary">Clear results</button>
+    </div>
+    <div id="status" aria-live="polite"></div>
+  </div>
+
+  <div id="results"></div>
+
+  <p class="foot">Only uses details that sellers or marketplaces show publicly. Check each detail before you contact anyone, and follow anti-spam and data-protection rules (TRAI DND, DPDP Act) when you reach out.</p>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const leads = [];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t || u)}</a>`;
+
+function chips(list, kind) {
+  if (!list || !list.length) return '<span class="none">Not found</span>';
+  return list.map(x => {
+    const v = x.value;
+    const href = kind === "phone" ? "tel:" + v : "mailto:" + v;
+    const wa = kind === "phone" && !v.startsWith("1800") ? ` ${link("https://wa.me/" + v.replace("+",""), "WhatsApp")}` : "";
+    return `<span class="chip"><a href="${esc(href)}">${esc(v)}</a>${wa}<small>${esc(x.source)}</small><button title="Copy" onclick="navigator.clipboard.writeText('${esc(v)}')">copy</button></span>`;
+  }).join("");
+}
+
+function render(l) {
+  const socials = Object.entries(l.socials || {});
+  const biz = Object.entries(l.business_details || {});
+  const div = document.createElement("div");
+  div.className = "lead";
+  div.innerHTML = `
+    <h2>${esc(l.seller_name || l.brand || "Unknown seller")}</h2>
+    <div class="meta">${l.platform ? `<span class="tag">${esc(l.platform)}</span>` : ""}${esc(l.product_title || "")}
+      ${l.input_url ? "<br>" + link(l.input_url) : ""}</div>
+    <dl class="grid">
+      <dt>Phone numbers</dt><dd>${chips(l.phones, "phone")}</dd>
+      <dt>Emails</dt><dd>${chips(l.emails, "email")}</dd>
+      <dt>Website</dt><dd>${l.website ? link(l.website) : (l.website_candidates || []).length ? (l.website_candidates.map(c => link(c.url)).join("<br>") + ' <span class="hint">(possible)</span>') : '<span class="none">Not found</span>'}</dd>
+      <dt>Social media</dt><dd>${socials.length ? socials.map(([n, us]) => us.map(u => `<div><span class="tag">${esc(n)}</span>${link(u)}</div>`).join("")).join("") : '<span class="none">Not found</span>'}</dd>
+      ${l.brand ? `<dt>Brand</dt><dd>${esc(l.brand)}</dd>` : ""}
+      ${l.seller_page ? `<dt>Seller page</dt><dd>${link(l.seller_page)}</dd>` : ""}
+      ${(l.gstin || []).length ? `<dt>GSTIN</dt><dd>${esc(l.gstin.join(", "))}</dd>` : ""}
+      ${biz.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}
+      ${(l.directory_listings || []).length ? `<dt>Listings</dt><dd>${l.directory_listings.map(d => `<div>${link(d.url, d.title)}</div>`).join("")}</dd>` : ""}
+    </dl>
+    ${(l.notes || []).map(n => `<div class="note">${esc(n)}</div>`).join("")}`;
+  $("results").prepend(div);
+}
+
+$("go").onclick = async () => {
+  const urls = $("urls").value.split(/\s+/).map(s => s.trim()).filter(Boolean);
+  const seller = $("seller").value.trim();
+  const jobs = urls.length ? urls : (seller ? [null] : []);
+  if (!jobs.length) { $("status").textContent = "Paste at least one product link or type a seller name."; return; }
+  $("go").disabled = true;
+  for (let i = 0; i < jobs.length; i++) {
+    $("status").textContent = `Looking up ${i + 1} of ${jobs.length}... this takes 20-60 seconds per link.`;
+    try {
+      const r = await fetch("/api/lookup", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: jobs[i], seller_name: seller, quick: $("quick").checked }) });
+      const data = await r.json();
+      if (!r.ok) throw new Error(data.error || r.statusText);
+      leads.push(data); render(data);
+    } catch (e) {
+      const d = document.createElement("div"); d.className = "lead";
+      d.innerHTML = `<div class="note">${esc(jobs[i] || seller)}: ${esc(e.message)}</div>`;
+      $("results").prepend(d);
+    }
+  }
+  $("status").textContent = `Done. ${leads.length} lead(s) found so far.`;
+  $("go").disabled = false;
+  $("csv").disabled = !leads.length;
+};
+
+$("csv").onclick = async () => {
+  const r = await fetch("/api/csv", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ leads }) });
+  const blob = await r.blob();
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "seller_leads.csv"; a.click();
+};
+
+$("clear").onclick = () => { leads.length = 0; $("results").innerHTML = ""; $("status").textContent = ""; $("csv").disabled = true; };
+</script>
+</body>
+</html>

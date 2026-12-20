@@ -1,0 +1,15 @@
+{
+  "_readme": "Edit these values, then run: node build.mjs  (output goes to dist/). Values marked PLACEHOLDER must be replaced before running ads.",
+  "siteUrl": "https://www.example.com",
+  "phoneDisplay": "(330) 555-0192",
+  "phoneE164": "+13305550192",
+  "webhookUrl": "",
+  "metaPixelId": "",
+  "hoursWeekday": "Mon–Fri 8:00 AM – 6:00 PM",
+  "hoursWeekend": "Sat by appointment · Sun closed",
+  "hoursSchema": ["Mo-Fr 08:00-18:00"],
+  "instagramUrl": "https://www.instagram.com/blcroofingoh/",
+  "instagramHandle": "@blcroofingoh",
+  "facebookUrl": "",
+  "googleReviewsUrl": ""
+}

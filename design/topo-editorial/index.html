@@ -69,32 +69,21 @@ section{position:relative;z-index:1}
 
 /* ---------- 1. hero ---------- */
 .hero{height:100vh;min-height:680px;display:grid;place-items:end center;overflow:hidden}
-.hero-figure{position:relative;width:min(70vw,760px);aspect-ratio:1/1.15;margin-bottom:-6vh;cursor:none}
-.hero-figure .layer{position:absolute;inset:0;border-radius:48% 48% 0 0/42% 42% 0 0;overflow:hidden}
-.layer.base{background:
-   radial-gradient(60% 50% at 50% 38%,#cfc6b8 0 40%,transparent 41%),
-   radial-gradient(90% 60% at 50% 110%,#2b2b27 0 60%,transparent 61%),
-   linear-gradient(#e9e8e0,#e9e8e0)}
-.layer.base::after{content:"";position:absolute;left:50%;top:22%;width:34%;height:6%;transform:translateX(-50%);
-   background:radial-gradient(circle at 25% 50%,#3a3a33 0 18%,transparent 20%),radial-gradient(circle at 75% 50%,#3a3a33 0 18%,transparent 20%)}
-.layer.skin{--x:50%;--y:40%;
-  background:
-    repeating-radial-gradient(ellipse 120% 80% at 30% 20%,var(--olive) 0 6px,transparent 6px 26px),repeating-radial-gradient(ellipse 90% 120% at 80% 90%,var(--olive) 0 5px,transparent 5px 22px),
-    var(--lime);
-  -webkit-mask:radial-gradient(circle 220px at var(--x) var(--y),transparent 0 98%,#000 100%);
-          mask:radial-gradient(circle 220px at var(--x) var(--y),transparent 0 98%,#000 100%);
-  transition:-webkit-mask-position .2s}
-.layer.skin::before{content:"";position:absolute;left:8%;right:8%;top:40%;height:16%;border-radius:40px;
-  background:linear-gradient(100deg,#0b0b0b 0 40%,#3b3b3b 55%,#0b0b0b 70%)}
-.cursor-ring{position:absolute;width:440px;height:440px;margin:-220px 0 0 -220px;border:1.5px dashed rgba(40,44,32,.35);border-radius:50%;pointer-events:none;
-  left:var(--x);top:var(--y);transition:opacity .3s}
+.hero-figure{position:relative;height:min(90vh,1100px);aspect-ratio:1038/1290;max-width:92vw}
+.hero-figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:bottom;user-select:none;-webkit-user-drag:none}
+.hero-figure .livery{--x:60%;--y:30%;--r:150px;
+  -webkit-mask:radial-gradient(circle var(--r) at var(--x) var(--y),transparent 0 97%,#000 100%);
+          mask:radial-gradient(circle var(--r) at var(--x) var(--y),transparent 0 97%,#000 100%)}
+.cursor-ring{--x:60%;--y:30%;position:absolute;width:316px;height:316px;margin:-158px 0 0 -158px;border:1.5px dashed rgba(40,44,32,.4);border-radius:50%;pointer-events:none;left:var(--x);top:var(--y)}
 .next-card{position:absolute;left:18px;bottom:18px;width:100px;padding:12px 10px 10px;border:1.5px solid currentColor;text-align:center;
   clip-path:polygon(0 0,62% 0,72% 12px,100% 12px,100% 100%,0 100%);color:var(--olive)}
 .next-card .label{display:block}
 .next-card hr{border:0;border-top:1.5px solid currentColor;margin:10px 0}
 .hero-tag{position:absolute;right:22px;bottom:22px;text-align:right}
-.hero-tag h1{font-size:38px;font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.02em}
+.hero-tag h1{font-size:38px;font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.02em;color:var(--olive)}
 .hero-tag h1 .serif{display:block;font-size:42px;text-transform:none}
+.sig-img{display:block;aspect-ratio:1059/459;background:currentColor;-webkit-mask:url(assets/signature.png) center/contain no-repeat;mask:url(assets/signature.png) center/contain no-repeat}
+.hero-tag .sig-img{width:170px;margin:0 0 6px auto;color:var(--olive)}
 
 /* ---------- 2. marquee ---------- */
 .marquee-sec{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:60px;padding:120px 0;overflow:hidden}
@@ -106,8 +95,9 @@ section{position:relative;z-index:1}
 .row.r1 span{font-family:var(--serif);color:transparent;-webkit-text-stroke:2px var(--lime-soft);
   background:repeating-linear-gradient(90deg,var(--lime-soft) 0 6px,transparent 6px 9px);-webkit-background-clip:text;background-clip:text}
 .row.r2 span{font-weight:800;color:var(--sage);letter-spacing:-.03em}
-.track .frame{position:absolute;left:50%;top:50%;width:min(36vw,500px);aspect-ratio:3/2;transform:translate(-50%,-50%);
-  background:linear-gradient(160deg,#6e7064,#3f423a);filter:grayscale(1);z-index:2;display:grid;place-items:center;color:var(--sage)}
+.track .frame{position:absolute;left:50%;top:50%;width:min(30vw,420px);aspect-ratio:4/5;transform:translate(-50%,-50%);z-index:2;overflow:hidden}
+.track .frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.9) brightness(.85);transition:filter .8s var(--ease)}
+.track .frame:hover img{filter:none}
 
 /* ---------- 3. manifesto ---------- */
 .manifesto{min-height:110vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:160px 6vw;text-align:center}
@@ -118,18 +108,24 @@ section{position:relative;z-index:1}
 .manifesto p .serif{text-transform:uppercase;letter-spacing:-.04em;font-weight:400}
 
 /* ---------- 4. scattered gallery ---------- */
-.gallery{position:relative;height:200vh}
+.gallery{position:relative;height:190vh}
 .shot{position:absolute;will-change:transform}
 .shot figcaption{margin-bottom:10px}
-.shot .ph{width:100%;aspect-ratio:var(--ar,4/5);filter:grayscale(1) sepia(.25) brightness(.95);transition:filter .7s var(--ease),transform .7s var(--ease)}
+.shot .ph{width:100%;aspect-ratio:var(--ar,4/5);object-fit:cover;filter:grayscale(1) sepia(.25) brightness(.95);transition:filter .7s var(--ease),transform .7s var(--ease)}
 .shot:hover .ph{filter:none;transform:scale(1.02)}
 .quote{position:absolute;max-width:420px;font-family:var(--serif);font-size:22px;line-height:1.05;letter-spacing:-.01em;color:var(--sage-dim)}
 .quote b{color:var(--paper);font-weight:500}
-.quote .sig{font-family:var(--script);font-size:30px;color:var(--lime-soft);margin-top:18px;display:block;transform:rotate(-6deg);transform-origin:left}
+.quote .sig-img{width:130px;margin-top:16px;color:var(--lime-soft)}
 
 /* ---------- 5. split headline ---------- */
-.split{min-height:100vh;display:grid;place-items:center;padding:140px 4vw;overflow:hidden}
-.split-wrap{display:flex;gap:4vw}
+.split{min-height:100vh;display:grid;place-items:center;padding:120px 4vw;overflow:hidden}
+.split .side{position:absolute;bottom:0;height:min(54vh,560px);width:auto;z-index:0;transition:transform .9s var(--ease),filter .9s var(--ease);filter:grayscale(.15)}
+.split .side.l{left:-2vw;transform-origin:left bottom}
+.split .side.r{right:-2vw;transform-origin:right bottom}
+.split:has(a.on:hover) .side.l,.split:has(a.off:hover) .side.r{transform:scale(1.06);filter:none}
+.split:has(a.on:hover) .side.r,.split:has(a.off:hover) .side.l{filter:grayscale(1) opacity(.5)}
+.split-wrap{position:relative;z-index:1;transform:translateY(-16vh)}
+.split-wrap{display:flex;gap:3vw}
 .split a{position:relative;text-decoration:none;color:var(--olive);text-align:left}
 .split .top{font-family:var(--serif);font-size:clamp(60px,8vw,118px);line-height:.8;display:block;letter-spacing:-.03em}
 .split .bot{font-weight:800;font-size:clamp(60px,8vw,112px);line-height:.85;letter-spacing:-.04em;display:block;text-transform:uppercase}
@@ -144,10 +140,11 @@ footer .big{font-weight:900;font-size:15.5vw;line-height:.8;letter-spacing:-.06e
 footer .big .serif{font-weight:400;color:var(--lime-soft)}
 footer .meta{display:flex;justify-content:space-between;margin-top:30px;color:var(--sage-dim)}
 @media (max-width:760px){
+  .split{grid-template-columns:1fr}.split .side{display:none}
   .split-wrap{flex-direction:column}
   .gallery{height:auto;display:grid;gap:40px;padding:120px 18px}
   .shot,.quote{position:relative!important;left:auto!important;top:auto!important;width:100%!important;transform:none!important}
-  .mark,.hero-tag{display:none}
+  .mark,.hero-tag,.next-card{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -168,52 +165,54 @@ footer .meta{display:flex;justify-content:space-between;margin-top:30px;color:va
 <!-- 1. HERO -->
 <section class="hero" data-theme="light">
   <div class="hero-figure" id="heroFig">
-    <div class="layer base"></div>
-    <div class="layer skin" id="skin"></div>
+    <img src="assets/hero-portrait.png" alt="Portrait of Nova Ridge">
+    <img class="livery" id="livery" src="assets/hero-livery.png" alt="">
     <div class="cursor-ring" id="ring"></div>
   </div>
   <div class="next-card">
     <span class="label">Next race</span>
-    <svg viewBox="0 0 60 30" width="56" style="margin:12px auto"><path d="M4 24c10-2 12-16 22-16s8 10 18 8 10-8 12-10" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-    <span class="label">Alpine 100K</span><hr><span class="label">Pro since 2019</span>
+    <svg viewBox="0 0 60 30" width="56" style="margin:12px auto"><path d="M6 22c4-10 10-14 18-12s6 10 14 10 10-6 14-12l2 8c-6 6-10 10-18 8s-10-8-16-6-8 6-14 4Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <span class="label">Monza GP</span><hr><span class="label">Pro since 2019</span>
   </div>
-  <div class="hero-tag"><h1><span class="serif">Trail</span>Runner</h1></div>
+  <div class="hero-tag"><span class="sig-img" role="img" aria-label="Nova Ridge signature"></span><h1><span class="serif">Pro</span>Racer</h1></div>
 </section>
 
 <!-- 2. MARQUEE -->
 <section class="marquee-sec" data-theme="dark">
-  <div class="intro reveal"><div class="glyph">nr</div><div class="label">A note from the ridge</div></div>
+  <div class="intro reveal"><div class="glyph">nr</div><div class="label">A message from Nova</div></div>
   <div class="track">
-    <div class="row r1" data-speed="-1"><span>Above the clouds</span><span>Above the clouds</span><span>Above the clouds</span><span>Above the clouds</span></div>
-    <div class="row r2" data-speed="1"><span>Every summit was earned</span><span>Every summit was earned</span><span>Every summit was earned</span></div>
-    <div class="frame"><span class="label">Video still</span></div>
+    <div class="row r1" data-speed="-1"><span>Built for the limit</span><span>Built for the limit</span><span>Built for the limit</span><span>Built for the limit</span></div>
+    <div class="row r2" data-speed="1"><span>Every podium was earned</span><span>Every podium was earned</span><span>Every podium was earned</span></div>
+    <div class="frame"><img src="assets/message.jpg" alt="Nova Ridge looking at camera"></div>
   </div>
 </section>
 
 <!-- 3. MANIFESTO -->
 <section class="manifesto" data-theme="dark">
-  <div class="label reveal">Ultra-distance since 2019</div>
-  <p id="manifesto"><span class="serif accent">Chasing</span> distance, climbing for <span class="serif accent">altitude</span>, carrying every lesson down the mountain. Writing a <span class="serif accent">story</span> on and off the trail.</p>
+  <div class="label reveal">Racing since 2019</div>
+  <p id="manifesto"><span class="serif accent">Redefining</span> speed, fighting for <span class="serif accent">wins</span>, bringing every lesson back to the grid. Building a <span class="serif accent">legacy</span> on and off the track.</p>
 </section>
 
 <!-- 4. GALLERY -->
 <section class="gallery" data-theme="moss">
-  <figure class="shot" style="left:4vw;top:8vh;width:15vw" data-par=".25"><figcaption class="label">Dolomites, 2024</figcaption><div class="ph" style="background:linear-gradient(150deg,#9aa38a,#3e4635)"></div></figure>
-  <div class="quote reveal" style="left:26vw;top:10vh">It doesn't matter <b>where</b> you start, it's <b>how</b> you keep climbing from there.<span class="sig">Nova R.</span></div>
-  <figure class="shot" style="left:72vw;top:4vh;width:14vw;--ar:1/1" data-par="-.15"><figcaption class="label">Chamonix, 2023</figcaption><div class="ph" style="background:linear-gradient(200deg,#c9b48a,#5a4d36)"></div></figure>
-  <figure class="shot" style="left:26vw;top:40vh;width:40vw;--ar:11/10" data-par=".08"><figcaption class="label">Western States, 2024</figcaption><div class="ph" style="background:radial-gradient(circle at 60% 40%,#f08a3c,#7a2f14 55%,#1d140f)"></div></figure>
-  <figure class="shot" style="left:84vw;top:60vh;width:16vw;--ar:1/1.1" data-par="-.3"><figcaption class="label">Lake District, 2025</figcaption><div class="ph" style="background:linear-gradient(120deg,#c7f02c,#2f3a12)"></div></figure>
-  <figure class="shot" style="left:0;top:80vh;width:14vw" data-par=".35"><figcaption class="label">Awards night, 2024</figcaption><div class="ph" style="background:linear-gradient(170deg,#d8d6cc,#2a2a26)"></div></figure>
-  <figure class="shot" style="left:70vw;top:118vh;width:22vw;--ar:1/1" data-par=".12"><figcaption class="label">Patagonia, 2024</figcaption><div class="ph" style="background:linear-gradient(140deg,#7fa6c4,#203445)"></div></figure>
-  <div class="quote reveal" style="left:28vw;top:150vh">Since I was seven and ran my first fell race, I've chased that <b>feeling</b> every single day.<span class="sig">Nova R.</span></div>
+  <figure class="shot" style="left:3vw;top:6vh;width:16vw;--ar:292/334" data-par=".25"><figcaption class="label">Season gala, 2024</figcaption><img class="ph" src="assets/g1.jpg" alt="Nova Ridge in a black suit at a gala"></figure>
+  <div class="quote reveal" style="left:26vw;top:8vh">It doesn't matter <b>where</b> you start, it's <b>how</b> you keep pushing from there.<span class="sig-img" role="img" aria-label="signature"></span></div>
+  <figure class="shot" style="left:70vw;top:2vh;width:15vw;--ar:318/334" data-par="-.15"><figcaption class="label">Los Angeles, 2023</figcaption><img class="ph" src="assets/g2.jpg" alt="Nova Ridge running past palm trees"></figure>
+  <figure class="shot" style="left:26vw;top:36vh;width:42vw;--ar:437/334" data-par=".08"><figcaption class="label">Grand Prix win, 2024</figcaption><img class="ph" src="assets/g3.jpg" alt="Nova Ridge celebrating with a trophy"></figure>
+  <figure class="shot" style="left:82vw;top:56vh;width:18vw;--ar:327/358" data-par="-.3"><figcaption class="label">Race day, 2025</figcaption><img class="ph" src="assets/g4.jpg" alt="Lime swirl racing helmet close-up"></figure>
+  <figure class="shot" style="left:0;top:74vh;width:15vw;--ar:344/358" data-par=".35"><figcaption class="label">Off duty, 2024</figcaption><img class="ph" src="assets/g5.jpg" alt="Nova Ridge holding two puppies"></figure>
+  <figure class="shot" style="left:68vw;top:110vh;width:24vw;--ar:376/358" data-par=".12"><figcaption class="label">Behind the lens, 2024</figcaption><img class="ph" src="assets/g6.jpg" alt="Nova Ridge taking photos on a jet"></figure>
+  <div class="quote reveal" style="left:28vw;top:138vh">Since I was seven and sat in my first kart, I've chased that <b>feeling</b> every single day.<span class="sig-img" role="img" aria-label="signature"></span></div>
 </section>
 
 <!-- 5. SPLIT -->
 <section class="split" data-theme="light">
+  <img class="side l" src="assets/on.png" alt="Racing helmet in profile">
   <div class="split-wrap">
-    <a href="#"><span class="top">On</span><span class="bot">Trail</span><span class="scr">on</span><p>Results, splits and race photos from every season.</p></a>
-    <a href="#"><span class="top">Off</span><span class="bot">Trail</span><span class="scr">off</span><p>Campaigns, shoots and the stories in between.</p></a>
+    <a class="on" href="#"><span class="top">On</span><span class="bot">Track</span><span class="scr">on</span><p>Results, career stats and race photos from every season.</p></a>
+    <a class="off" href="#"><span class="top">Off</span><span class="bot">Track</span><span class="scr">off</span><p>Campaigns, shoots and the stories in between.</p></a>
   </div>
+  <img class="side r" src="assets/off.png" alt="Nova Ridge in profile">
 </section>
 
 <footer data-theme="dark">
@@ -242,10 +241,12 @@ document.querySelectorAll('[data-theme]:not(body)').forEach(s=>io.observe(s));
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.2});
 document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
 
-/* hero: cursor reveals what's under the "skin" */
-const fig=document.getElementById('heroFig'),skin=document.getElementById('skin'),ring=document.getElementById('ring');
-fig.addEventListener('pointermove',e=>{const r=fig.getBoundingClientRect(),x=(e.clientX-r.left)+'px',y=(e.clientY-r.top)+'px';
-  [skin,ring].forEach(el=>{el.style.setProperty('--x',x);el.style.setProperty('--y',y)})});
+/* hero: cursor peels the helmet away to reveal the face; idle drift until first move */
+const fig=document.getElementById('heroFig'),liv=document.getElementById('livery'),ring=document.getElementById('ring');
+let userMoved=false;
+function setHole(x,y){[liv,ring].forEach(el=>{el.style.setProperty('--x',x);el.style.setProperty('--y',y)})}
+fig.addEventListener('pointermove',e=>{userMoved=true;const r=fig.getBoundingClientRect();setHole((e.clientX-r.left)+'px',(e.clientY-r.top)+'px')});
+(function drift(t){if(userMoved)return;setHole((54+9*Math.sin(t/1400))+'%',(29+3*Math.sin(t/1100))+'%');requestAnimationFrame(drift)})(0);
 
 /* manifesto: split into words, light them up with scroll progress */
 const man=document.getElementById('manifesto');

@@ -78,7 +78,27 @@ const centres=[[250,800,9],[1250,250,10],[900,900,6],[1500,850,5]]; // x,y,rings
 - Hover: buttons lift 2px and the CTA gets a lime glow. Photos go from grayscale to colour and scale to 1.02 over .7s.
 - Always respect `prefers-reduced-motion`: turn off transitions and light every word.
 
-## 6. Checklist before shipping
+## 6. Imagery: ask the user for it, don't fake it
+
+The style depends on real photography. If you have no images, **give the user prompts and ask them to generate the images**, then build with what they send back. Colour-block placeholders make the page look flat. Use one consistent person and a lime/olive/black wardrobe throughout. The reference demo's files live in `design/topo-editorial/assets/`.
+
+| File | Use | Prompt essentials |
+|---|---|---|
+| `hero-portrait.png` | Hero base layer | Head and shoulders, straight on, centred, shoulders touching the bottom edge, plain off-white background, dark patterned jacket, editorial studio light |
+| `hero-livery.png` | Hero top layer (the cursor peels it away) | **Make it from the portrait image** so the framing matches exactly; same person wearing a full-face helmet or mask with a lime #D2FF00 and black swirl pattern |
+| `message.jpg` | Frame on the marquee band | Close-up looking into the camera, muted grey background |
+| `g1–g6.jpg` | Scattered gallery | Candid editorial moments: gala suit, action outdoors, a trophy win (the large centre shot), helmet close-up, a warm moment with pets, behind the scenes |
+| `on.png` / `off.png` | Split section, left and right | Helmet in profile facing right / the same person's head in profile, plain background |
+| `signature.png` | Hero tag, quotes | Black handwritten autograph on white, one flowing stroke with an underline |
+
+Preparing the images:
+- If the user sends one collage, find the white gutters (rows/columns of pure white), crop each panel, upscale it 3× with LANCZOS and apply a light unsharp mask.
+- For hero and split cutouts: scale each channel so the background becomes pure white, flood-fill from the borders to find the background, then save a PNG with a feathered alpha (MinFilter(3) plus GaussianBlur(1.5)). Don't use `mix-blend-mode:multiply`: sections with `z-index` isolate it, so it has no effect.
+- Signature: convert to an alpha mask (`alpha=(235-gray)*2.2`) and render it as `background:currentColor; mask:url(signature.png)` so it can be recoloured lime or olive.
+- Gallery images use `object-fit:cover` with `--ar` set to the crop's real aspect ratio.
+- In the hero, the cursor hole should drift slowly over the eyes until the user moves the mouse (`--x≈54–63%`, `--y≈29%`).
+
+## 7. Checklist before shipping
 
 - [ ] Only paper, olive and moss backgrounds, and the theme changes per section
 - [ ] Every big headline mixes sans uppercase with serif accent words

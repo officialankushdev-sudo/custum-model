@@ -2,6 +2,7 @@ import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 import {COLORS, EASE, TYPE} from '../config';
 import {Line, Stage} from '../primitives';
+import {cue} from '../timing';
 
 // A dark card drops in with a soft shadow and a 6 degree tilt.
 export const Shot05: React.FC = () => {
@@ -44,7 +45,7 @@ export const Shot05: React.FC = () => {
         <div style={{fontSize: 200, lineHeight: 1, color: COLORS.white}}>60s</div>
         <div style={{fontSize: 60, lineHeight: 1, color: COLORS.grey}}>Ad slot</div>
       </div>
-      <Line y={1360} size={TYPE.quiet} color={COLORS.ink} delay={12}>
+      <Line y={1360} size={TYPE.quiet} color={COLORS.ink} delay={cue('s5_text')}>
         “Sell it.”
       </Line>
     </Stage>

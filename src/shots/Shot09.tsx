@@ -2,12 +2,13 @@ import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 import {COLORS, EASE, SAFE_CENTER, TYPE} from '../config';
 import {Line, Stage} from '../primitives';
+import {cue} from '../timing';
 
 // The only colour in the film.
 export const Shot09: React.FC = () => {
   const frame = useCurrentFrame();
   const n = Math.round(
-    interpolate(frame, [2, 50], [0, 150], {
+    interpolate(frame, [2, cue('s9_sub') - 6], [0, 150], {
       extrapolateLeft: 'clamp',
       extrapolateRight: 'clamp',
       easing: EASE,
@@ -30,7 +31,7 @@ export const Shot09: React.FC = () => {
       >
         ${n}M+
       </Line>
-      <Line y={SAFE_CENTER + 150} size={75} color={COLORS.grey} delay={36}>
+      <Line y={SAFE_CENTER + 150} size={75} color={COLORS.grey} delay={cue('s9_sub')}>
         in sales. 100 days.
       </Line>
     </Stage>

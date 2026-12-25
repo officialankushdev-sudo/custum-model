@@ -1,1 +1,41 @@
-{}
+{
+ "starts": [
+  0,
+  83,
+  142,
+  216,
+  292,
+  374,
+  473,
+  527,
+  556,
+  716
+ ],
+ "cues": {
+  "s3_text": 3,
+  "s4_text": 38,
+  "s5_text": 45,
+  "s6_bubble": 40,
+  "s8_text": 16,
+  "s9_sub": 96,
+  "s10_text": 8
+ },
+ "holdEnd": 808,
+ "total": 834,
+ "voiceDur": 26.200813,
+ "audio": {
+  "voice": true,
+  "music": false,
+  "sfx": {
+   "rim": false,
+   "low-hit": false,
+   "tick": false,
+   "light-on": false,
+   "card-land": false,
+   "message": false,
+   "screen-on": false,
+   "counter": false,
+   "rim-return": false
+  }
+ }
+}

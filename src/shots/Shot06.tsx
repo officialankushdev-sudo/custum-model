@@ -1,10 +1,12 @@
 import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
-import {COLORS, EASE, s, SAFE_CENTER, TYPE} from '../config';
+import {COLORS, EASE, SAFE_CENTER, TYPE} from '../config';
 import {Stage, enterStyle, useEnter} from '../primitives';
+import {cue} from '../timing';
 
 const BUBBLE = '#EDEDF0';
-const DOTS_END = s(0.6);
+// Dots type until the reply's first word ("Sorry").
+const DOTS_END = cue('s6_bubble');
 
 const Dot: React.FC<{i: number}> = ({i}) => {
   const frame = useCurrentFrame();

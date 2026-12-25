@@ -47,3 +47,19 @@ export const SHOT_SECONDS: [number, number][] = [
 ];
 
 export const s = (sec: number) => Math.round(sec * FPS);
+
+export const AUDIO_LEVELS = {voice: 1, music: 0.1, sfx: 0.35};
+
+// At most one soft effect per shot (public/sfx/<name>.mp3). Shot 7 has none.
+// `at` is the frame inside the shot, or a cue name from timing.ts.
+export const SFX: {shot: number; name: string; at: number | string}[] = [
+  {shot: 1, name: 'rim', at: 0},
+  {shot: 2, name: 'low-hit', at: 0},
+  {shot: 3, name: 'tick', at: 's3_text'},
+  {shot: 4, name: 'light-on', at: 0},
+  {shot: 5, name: 'card-land', at: 14},
+  {shot: 6, name: 'message', at: 's6_bubble'},
+  {shot: 8, name: 'screen-on', at: 0},
+  {shot: 9, name: 'counter', at: 2},
+  {shot: 10, name: 'rim-return', at: 'rim'},
+];

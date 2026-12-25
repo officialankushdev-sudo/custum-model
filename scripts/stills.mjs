@@ -7,7 +7,7 @@ const cuts = JSON.parse(readFileSync('src/cuts.json', 'utf8'));
 const secs = [...cfg.matchAll(/\[(\d+\.\d+), (\d+\.\d+)\]/g)].map((m) => Math.round(+m[1] * 30));
 const starts = cuts.starts ?? secs;
 // Frame inside each shot where it is fully settled.
-const offsets = [50, 30, 60, 60, 60, 50, 20, 30, 100, 25];
+const offsets = [50, 30, 60, 60, 60, 50, 20, 26, 110, 30];
 starts.forEach((st, i) => {
   const n = String(i + 1).padStart(2, '0');
   execFileSync('npx', ['remotion', 'still', 'Reel', `out/stills/shot${n}.png`, `--frame=${st + offsets[i]}`, '--log=error'], {stdio: 'inherit'});

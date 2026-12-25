@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Sequence} from 'remotion';
 import {SHOTS} from './timing';
+import {Soundtrack} from './Soundtrack';
 import {Shot01} from './shots/Shot01';
 import {Shot02} from './shots/Shot02';
 import {Shot03} from './shots/Shot03';
@@ -21,5 +22,6 @@ export const Reel: React.FC = () => (
         <C />
       </Sequence>
     ))}
+    <Soundtrack />
   </AbsoluteFill>
 );

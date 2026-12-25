@@ -2,6 +2,7 @@ import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 import {COLORS, EASE, SAFE_CENTER, TYPE} from '../config';
 import {Line, Stage} from '../primitives';
+import {cue} from '../timing';
 
 // A plain rounded screen lights up white with a wide soft glow.
 export const Shot08: React.FC = () => {
@@ -40,7 +41,7 @@ export const Shot08: React.FC = () => {
           boxShadow: `0 0 40px rgba(255,255,255,${0.35 * on})`,
         }}
       />
-      <Line y={SAFE_CENTER} size={120} color={COLORS.ink} delay={4}>
+      <Line y={SAFE_CENTER} size={120} color={COLORS.ink} delay={cue('s8_text')}>
         It aired.
       </Line>
     </Stage>

@@ -2,6 +2,7 @@ import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 import {COLORS, EASE, TYPE} from '../config';
 import {Line, Stage} from '../primitives';
+import {cue} from '../timing';
 
 // An empty round plinth under a soft spotlight. Nothing arrives.
 export const Shot04: React.FC = () => {
@@ -70,7 +71,7 @@ export const Shot04: React.FC = () => {
           }}
         />
       </div>
-      <Line y={470} size={TYPE.quiet} color={COLORS.white} delay={8}>
+      <Line y={470} size={TYPE.quiet} color={COLORS.white} delay={cue('s4_text')}>
         No computer.
       </Line>
     </Stage>

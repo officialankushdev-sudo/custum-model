@@ -1,0 +1,347 @@
+[
+ {
+  "word": "Apple's",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "most",
+  "start": 0.54,
+  "end": 0.74
+ },
+ {
+  "word": "famous",
+  "start": 0.74,
+  "end": 1.18
+ },
+ {
+  "word": "ad",
+  "start": 1.18,
+  "end": 1.6
+ },
+ {
+  "word": "only",
+  "start": 1.6,
+  "end": 2.0
+ },
+ {
+  "word": "aired",
+  "start": 2.0,
+  "end": 2.38
+ },
+ {
+  "word": "because",
+  "start": 2.38,
+  "end": 2.76
+ },
+ {
+  "word": "someone",
+  "start": 2.76,
+  "end": 3.12
+ },
+ {
+  "word": "lied",
+  "start": 3.12,
+  "end": 3.46
+ },
+ {
+  "word": "to",
+  "start": 3.46,
+  "end": 3.68
+ },
+ {
+  "word": "them.",
+  "start": 3.68,
+  "end": 4.04
+ },
+ {
+  "word": "In",
+  "start": 4.64,
+  "end": 4.84
+ },
+ {
+  "word": "1984,",
+  "start": 4.84,
+  "end": 5.4
+ },
+ {
+  "word": "they",
+  "start": 5.98,
+  "end": 6.08
+ },
+ {
+  "word": "bought",
+  "start": 6.08,
+  "end": 6.22
+ },
+ {
+  "word": "a",
+  "start": 6.22,
+  "end": 6.42
+ },
+ {
+  "word": "Super",
+  "start": 6.42,
+  "end": 6.68
+ },
+ {
+  "word": "Bowl",
+  "start": 6.68,
+  "end": 6.86
+ },
+ {
+  "word": "slot",
+  "start": 6.86,
+  "end": 7.2
+ },
+ {
+  "word": "for",
+  "start": 7.2,
+  "end": 7.4
+ },
+ {
+  "word": "a",
+  "start": 7.4,
+  "end": 7.56
+ },
+ {
+  "word": "computer,",
+  "start": 7.56,
+  "end": 7.92
+ },
+ {
+  "word": "but",
+  "start": 8.26,
+  "end": 8.46
+ },
+ {
+  "word": "never",
+  "start": 8.46,
+  "end": 8.7
+ },
+ {
+  "word": "showed",
+  "start": 8.7,
+  "end": 9.02
+ },
+ {
+  "word": "it.",
+  "start": 9.02,
+  "end": 9.3
+ },
+ {
+  "word": "The",
+  "start": 9.74,
+  "end": 9.88
+ },
+ {
+  "word": "board",
+  "start": 9.88,
+  "end": 10.1
+ },
+ {
+  "word": "hated",
+  "start": 10.1,
+  "end": 10.44
+ },
+ {
+  "word": "it",
+  "start": 10.44,
+  "end": 10.72
+ },
+ {
+  "word": "and",
+  "start": 10.72,
+  "end": 10.86
+ },
+ {
+  "word": "said,",
+  "start": 10.86,
+  "end": 11.1
+ },
+ {
+  "word": "sell",
+  "start": 11.22,
+  "end": 11.5
+ },
+ {
+  "word": "the",
+  "start": 11.5,
+  "end": 11.7
+ },
+ {
+  "word": "slot,",
+  "start": 11.7,
+  "end": 12.02
+ },
+ {
+  "word": "but",
+  "start": 12.36,
+  "end": 12.56
+ },
+ {
+  "word": "the",
+  "start": 12.56,
+  "end": 12.66
+ },
+ {
+  "word": "agency",
+  "start": 12.66,
+  "end": 12.98
+ },
+ {
+  "word": "replied,",
+  "start": 12.98,
+  "end": 13.46
+ },
+ {
+  "word": "sorry,",
+  "start": 13.8,
+  "end": 14.08
+ },
+ {
+  "word": "nobody",
+  "start": 14.52,
+  "end": 14.7
+ },
+ {
+  "word": "wants",
+  "start": 14.7,
+  "end": 15.0
+ },
+ {
+  "word": "it.",
+  "start": 15.0,
+  "end": 15.28
+ },
+ {
+  "word": "They",
+  "start": 15.82,
+  "end": 15.92
+ },
+ {
+  "word": "never",
+  "start": 15.92,
+  "end": 16.26
+ },
+ {
+  "word": "even",
+  "start": 16.26,
+  "end": 16.48
+ },
+ {
+  "word": "tried.",
+  "start": 16.48,
+  "end": 16.96
+ },
+ {
+  "word": "So",
+  "start": 17.56,
+  "end": 17.72
+ },
+ {
+  "word": "the",
+  "start": 17.72,
+  "end": 17.86
+ },
+ {
+  "word": "ad",
+  "start": 17.86,
+  "end": 18.1
+ },
+ {
+  "word": "aired",
+  "start": 18.1,
+  "end": 18.54
+ },
+ {
+  "word": "and",
+  "start": 18.54,
+  "end": 18.84
+ },
+ {
+  "word": "Apple",
+  "start": 18.84,
+  "end": 19.14
+ },
+ {
+  "word": "made",
+  "start": 19.14,
+  "end": 19.34
+ },
+ {
+  "word": "over",
+  "start": 19.34,
+  "end": 19.62
+ },
+ {
+  "word": "150",
+  "start": 19.62,
+  "end": 20.56
+ },
+ {
+  "word": "million",
+  "start": 20.56,
+  "end": 21.18
+ },
+ {
+  "word": "dollars",
+  "start": 21.18,
+  "end": 21.72
+ },
+ {
+  "word": "in",
+  "start": 21.72,
+  "end": 21.98
+ },
+ {
+  "word": "100",
+  "start": 21.98,
+  "end": 22.52
+ },
+ {
+  "word": "days.",
+  "start": 22.52,
+  "end": 23.0
+ },
+ {
+  "word": "Would",
+  "start": 23.88,
+  "end": 23.98
+ },
+ {
+  "word": "you",
+  "start": 23.98,
+  "end": 24.14
+ },
+ {
+  "word": "risk",
+  "start": 24.14,
+  "end": 24.36
+ },
+ {
+  "word": "your",
+  "start": 24.36,
+  "end": 24.6
+ },
+ {
+  "word": "job",
+  "start": 24.6,
+  "end": 24.88
+ },
+ {
+  "word": "for",
+  "start": 24.88,
+  "end": 25.12
+ },
+ {
+  "word": "one",
+  "start": 25.12,
+  "end": 25.42
+ },
+ {
+  "word": "idea?",
+  "start": 25.42,
+  "end": 25.78
+ }
+]

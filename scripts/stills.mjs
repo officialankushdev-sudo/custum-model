@@ -7,7 +7,7 @@ rmSync('out/stills', {recursive: true, force: true});
 mkdirSync('out/stills', {recursive: true});
 starts.forEach((st, i) => {
   const end = starts[i + 1] ?? total;
-  const frame = i === starts.length - 1 ? holdEnd - 2 : end - 3;
+  const frame = i === starts.length - 1 ? holdEnd - 2 : end - 3; // last shot: before the rim returns
   const n = String(i + 1).padStart(2, '0');
   execFileSync('npx', ['remotion', 'still', 'Reel', `out/stills/shot${n}.png`, `--frame=${frame}`, '--log=error'], {stdio: 'inherit'});
   console.log('shot', n, 'frame', frame);

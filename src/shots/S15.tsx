@@ -4,7 +4,7 @@ import {COLORS, EASE, TYPE} from '../config';
 import {Line, Stage, enterStyle, useEnter} from '../primitives';
 import {cue} from '../timing';
 
-// A dark card balanced on its edge, slowly tipping. Your job.
+// "Would you risk your job": a dark card balanced on its edge, slowly tipping.
 export const S15: React.FC = () => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
@@ -16,7 +16,6 @@ export const S15: React.FC = () => {
   return (
     <Stage bg="white">
       <div style={{position: 'absolute', inset: 0, ...enterStyle(p)}}>
-        {/* contact shadow */}
         <div
           style={{
             position: 'absolute', left: 540 - 300, top: baseY - 40, width: 600, height: 80, borderRadius: '50%',
@@ -35,7 +34,7 @@ export const S15: React.FC = () => {
         />
       </div>
       <Line y={1330} size={TYPE.quiet} color={COLORS.ink} delay={cue('s15_text')}>
-        Your job.
+        Risk your job?
       </Line>
     </Stage>
   );

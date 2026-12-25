@@ -6,67 +6,67 @@
  },
  {
   "word": "most",
-  "start": 0.54,
+  "start": 0.56,
   "end": 0.74
  },
  {
   "word": "famous",
-  "start": 0.74,
+  "start": 0.75,
   "end": 1.18
  },
  {
   "word": "ad",
-  "start": 1.18,
+  "start": 1.21,
   "end": 1.6
  },
  {
   "word": "only",
-  "start": 1.6,
+  "start": 1.61,
   "end": 2.0
  },
  {
   "word": "aired",
-  "start": 2.0,
+  "start": 2.02,
   "end": 2.38
  },
  {
   "word": "because",
-  "start": 2.38,
+  "start": 2.4,
   "end": 2.76
  },
  {
   "word": "someone",
-  "start": 2.76,
+  "start": 2.77,
   "end": 3.12
  },
  {
   "word": "lied",
-  "start": 3.12,
+  "start": 3.13,
   "end": 3.46
  },
  {
   "word": "to",
-  "start": 3.46,
+  "start": 3.48,
   "end": 3.68
  },
  {
   "word": "them.",
-  "start": 3.68,
+  "start": 3.69,
   "end": 4.04
  },
  {
   "word": "In",
-  "start": 4.64,
+  "start": 4.68,
   "end": 4.84
  },
  {
   "word": "1984,",
-  "start": 4.84,
+  "start": 4.85,
   "end": 5.4
  },
  {
   "word": "they",
-  "start": 5.98,
+  "start": 6.0,
   "end": 6.08
  },
  {
@@ -76,37 +76,37 @@
  },
  {
   "word": "a",
-  "start": 6.22,
+  "start": 6.24,
   "end": 6.42
  },
  {
   "word": "Super",
-  "start": 6.42,
+  "start": 6.46,
   "end": 6.68
  },
  {
   "word": "Bowl",
-  "start": 6.68,
+  "start": 6.7,
   "end": 6.86
  },
  {
   "word": "slot",
-  "start": 6.86,
+  "start": 6.87,
   "end": 7.2
  },
  {
   "word": "for",
-  "start": 7.2,
+  "start": 7.21,
   "end": 7.4
  },
  {
   "word": "a",
-  "start": 7.4,
+  "start": 7.41,
   "end": 7.56
  },
  {
   "word": "computer,",
-  "start": 7.56,
+  "start": 7.57,
   "end": 7.92
  },
  {
@@ -121,227 +121,227 @@
  },
  {
   "word": "showed",
-  "start": 8.7,
+  "start": 8.72,
   "end": 9.02
  },
  {
   "word": "it.",
-  "start": 9.02,
+  "start": 9.05,
   "end": 9.3
  },
  {
   "word": "The",
-  "start": 9.74,
+  "start": 9.75,
   "end": 9.88
  },
  {
   "word": "board",
-  "start": 9.88,
+  "start": 9.9,
   "end": 10.1
  },
  {
   "word": "hated",
-  "start": 10.1,
+  "start": 10.12,
   "end": 10.44
  },
  {
   "word": "it",
-  "start": 10.44,
+  "start": 10.48,
   "end": 10.72
  },
  {
   "word": "and",
-  "start": 10.72,
+  "start": 10.73,
   "end": 10.86
  },
  {
   "word": "said,",
-  "start": 10.86,
+  "start": 10.87,
   "end": 11.1
  },
  {
   "word": "sell",
-  "start": 11.22,
+  "start": 11.26,
   "end": 11.5
  },
  {
   "word": "the",
-  "start": 11.5,
+  "start": 11.51,
   "end": 11.7
  },
  {
   "word": "slot,",
-  "start": 11.7,
+  "start": 11.72,
   "end": 12.02
  },
  {
   "word": "but",
-  "start": 12.36,
+  "start": 12.4,
   "end": 12.56
  },
  {
   "word": "the",
-  "start": 12.56,
+  "start": 12.57,
   "end": 12.66
  },
  {
   "word": "agency",
-  "start": 12.66,
+  "start": 12.69,
   "end": 12.98
  },
  {
   "word": "replied,",
-  "start": 12.98,
+  "start": 13.01,
   "end": 13.46
  },
  {
   "word": "sorry,",
-  "start": 13.8,
+  "start": 13.84,
   "end": 14.08
  },
  {
   "word": "nobody",
-  "start": 14.52,
+  "start": 14.51,
   "end": 14.7
  },
  {
   "word": "wants",
-  "start": 14.7,
+  "start": 14.72,
   "end": 15.0
  },
  {
   "word": "it.",
-  "start": 15.0,
+  "start": 15.03,
   "end": 15.28
  },
  {
   "word": "They",
-  "start": 15.82,
+  "start": 15.78,
   "end": 15.92
  },
  {
   "word": "never",
-  "start": 15.92,
+  "start": 15.94,
   "end": 16.26
  },
  {
   "word": "even",
-  "start": 16.26,
+  "start": 16.28,
   "end": 16.48
  },
  {
   "word": "tried.",
-  "start": 16.48,
+  "start": 16.5,
   "end": 16.96
  },
  {
   "word": "So",
-  "start": 17.56,
+  "start": 17.57,
   "end": 17.72
  },
  {
   "word": "the",
-  "start": 17.72,
+  "start": 17.73,
   "end": 17.86
  },
  {
   "word": "ad",
-  "start": 17.86,
+  "start": 17.88,
   "end": 18.1
  },
  {
   "word": "aired",
-  "start": 18.1,
+  "start": 18.12,
   "end": 18.54
  },
  {
   "word": "and",
-  "start": 18.54,
+  "start": 18.72,
   "end": 18.84
  },
  {
   "word": "Apple",
-  "start": 18.84,
+  "start": 18.86,
   "end": 19.14
  },
  {
   "word": "made",
-  "start": 19.14,
+  "start": 19.15,
   "end": 19.34
  },
  {
   "word": "over",
-  "start": 19.34,
+  "start": 19.36,
   "end": 19.62
  },
  {
   "word": "150",
-  "start": 19.62,
+  "start": 19.65,
   "end": 20.56
  },
  {
   "word": "million",
-  "start": 20.56,
-  "end": 21.18
+  "start": 20.68,
+  "end": 20.98
  },
  {
   "word": "dollars",
-  "start": 21.18,
-  "end": 21.72
+  "start": 20.98,
+  "end": 21.4
  },
  {
   "word": "in",
-  "start": 21.72,
-  "end": 21.98
+  "start": 21.4,
+  "end": 21.55
  },
  {
   "word": "100",
-  "start": 21.98,
+  "start": 21.55,
   "end": 22.52
  },
  {
   "word": "days.",
-  "start": 22.52,
+  "start": 22.54,
   "end": 23.0
  },
  {
   "word": "Would",
-  "start": 23.88,
+  "start": 23.84,
   "end": 23.98
  },
  {
   "word": "you",
-  "start": 23.98,
+  "start": 24.0,
   "end": 24.14
  },
  {
   "word": "risk",
-  "start": 24.14,
+  "start": 24.16,
   "end": 24.36
  },
  {
   "word": "your",
-  "start": 24.36,
+  "start": 24.39,
   "end": 24.6
  },
  {
   "word": "job",
-  "start": 24.6,
+  "start": 24.62,
   "end": 24.88
  },
  {
   "word": "for",
-  "start": 24.88,
+  "start": 24.91,
   "end": 25.12
  },
  {
   "word": "one",
-  "start": 25.12,
+  "start": 25.15,
   "end": 25.42
  },
  {
   "word": "idea?",
-  "start": 25.42,
+  "start": 25.43,
   "end": 25.78
  }
 ]

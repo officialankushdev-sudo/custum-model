@@ -18,9 +18,8 @@ import {S13} from './shots/S13';
 import {S14} from './shots/S14';
 import {S15} from './shots/S15';
 import {S16} from './shots/S16';
-import {S17} from './shots/S17';
 
-const COMPONENTS = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17];
+const COMPONENTS = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16];
 
 export const Reel: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>

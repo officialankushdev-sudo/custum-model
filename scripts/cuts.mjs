@@ -2,6 +2,8 @@
 // shot start frames, in-shot cue frames, total length and which audio files exist.
 // Each cut is snapped to the acoustic onset of its word (end of the silence
 // before it, from ffmpeg silencedetect) when one is within 0.2 s.
+// src/words.json = Whisper small.en + medium.en averaged, with the hand-checked
+// corrections in scripts/word_fixes.json.
 import {spawnSync} from 'node:child_process';
 import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 
@@ -25,8 +27,8 @@ const EVENTS = [
   ['cut', 'so'], ['cue', 'aired', 's12_text'],           // 12 screen on
   ['cut', 'and'], ['cue', 'million', 's13_land'],        // 13 counter
   ['cut', 'in'],                                         // 14 100 days
-  ['cut', 'would'], ['cue', 'job', 's15_text'],          // 15 your job
-  ['cut', 'for'], ['cue', 'idea', 's16_text'],           // 16 one idea
+  ['cut', 'would'], ['cue', 'risk', 's15_text'],         // 15 risk your job?
+  ['cut', 'for'], ['cue', 'one', 's16_text'],            // 16 one idea? -> rim returns
 ];
 
 const run = (cmd, args) => {
@@ -47,7 +49,7 @@ for (const [kind, w, name] of EVENTS) {
   if (i >= words.length) throw new Error(`word not found: ${w}`);
   let t = words[i].start;
   const snap = onsets.find((o) => Math.abs(o - t) <= 0.2);
-  if (kind === 'cut' && snap !== undefined && starts.length > 0) t = snap;
+  if (kind === 'cut' && t > 0 && snap !== undefined) t = snap;
   const f = Math.round(t * FPS);
   if (kind === 'cut') starts.push(f);
   else cues[name] = f - starts[starts.length - 1];
@@ -58,16 +60,15 @@ for (const [kind, w, name] of EVENTS) {
 // Voice ends where the last silence begins (or at the last word's end).
 const lastWordEnd = words[words.length - 1].end;
 const voiceEnd = Math.max(lastWordEnd, silStarts.filter((x) => x > lastWordEnd - 0.5).pop() ?? lastWordEnd);
-// Shot 17 "Risk it?" starts just after the voice ends, holds 1 s, then the rim returns.
-starts.push(Math.round((voiceEnd + 0.1) * FPS));
-const holdEnd = starts[starts.length - 1] + 9 + FPS;
+// The last shot holds 1 s after the voice ends, then the rim light returns.
+const holdEnd = Math.round((voiceEnd + 1.0) * FPS);
 const total = holdEnd + 26;
 
 const audio = {
   voice: existsSync('public/voiceover.mp3'),
   music: existsSync('public/music.mp3'),
   sfx: Object.fromEntries(
-    ['rim', 'low-hit', 'tick', 'lift', 'light-on', 'card-land', 'message', 'screen-on', 'counter', 'tip', 'glow', 'rim-return']
+    ['rim', 'low-hit', 'tick', 'lift', 'light-on', 'card-land', 'message', 'screen-on', 'counter', 'tip', 'glow']
       .map((n) => [n, existsSync(`public/sfx/${n}.mp3`)]),
   ),
 };

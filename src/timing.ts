@@ -19,12 +19,12 @@ export const SHOTS = starts.map((from, i) => ({from, duration: (starts[i + 1] ??
 // In-shot cue frames (relative to the shot's first frame), with fallbacks.
 const CUE_DEFAULTS: Record<string, number> = {
   s4_text: 3, s5_text: 13, s5_lift: 26, s6_text: 11, s7_text: 3, s8_text: 11, s10_b1: 40, s10_b2: 61,
-  s12_text: 16, s13_land: 60, s15_text: 22, s16_text: 16,
+  s12_text: 17, s13_land: 58, s15_text: 9, s16_text: 8,
 };
 export const cue = (name: string) => c.cues?.[name] ?? CUE_DEFAULTS[name];
 
-// Frame inside the last shot where "Risk it?" stops holding and the rim returns.
+// Frame inside the last shot where it stops holding and the rim light returns.
 const last = starts.length - 1;
-export const SHOT17_HOLD_END = c.holdEnd !== undefined ? c.holdEnd - starts[last] : 39;
+export const LAST_HOLD_END = c.holdEnd !== undefined ? c.holdEnd - starts[last] : 61;
 
 export const AUDIO = c.audio ?? {voice: true, music: false, sfx: {}};

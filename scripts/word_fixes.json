@@ -1,0 +1,8 @@
+{
+  "_note": "Word starts checked by hand against the voice's loudness curve where Whisper small.en and medium.en disagreed by more than 0.15 s. Index = position in src/words.json.",
+  "and@18": 18.72,
+  "million": 20.68,
+  "dollars": 20.98,
+  "in@21": 21.40,
+  "100": 21.55
+}

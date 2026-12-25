@@ -11,11 +11,22 @@ const norm = (w) => w.toLowerCase().replace(/[^a-z0-9']/g, '').replace(/’/g, "
 
 // Events in script order. cut = new shot; cue = moment inside a shot.
 const EVENTS = [
-  ['cut', "apple's"], ['cut', 'someone'], ['cut', 'in'], ['cue', '1984', 's3_text'],
-  ['cut', 'for'], ['cue', 'never', 's4_text'], ['cut', 'the'], ['cue', 'sell', 's5_text'],
-  ['cut', 'but'], ['cue', 'sorry', 's6_bubble'], ['cut', 'they'], ['cut', 'so'],
-  ['cue', 'aired', 's8_text'], ['cut', 'and'], ['cue', 'in', 's9_sub'], ['cut', 'would'],
-  ['cue', 'risk', 's10_text'],
+  ['cut', "apple's"],                                    // 1 rim box
+  ['cut', 'only'],                                       // 2 dark screen
+  ['cut', 'someone'],                                    // 3 a lie
+  ['cut', 'in'], ['cue', '1984', 's4_text'],             // 4 1984
+  ['cut', 'they'], ['cue', 'super', 's5_text'], ['cue', 'slot', 's5_lift'], // 5 slots
+  ['cut', 'for'], ['cue', 'computer', 's6_text'],        // 6 computer on plinth
+  ['cut', 'but'], ['cue', 'never', 's7_text'],           // 7 empty plinth
+  ['cut', 'the'], ['cue', 'hated', 's8_text'],           // 8 hated it
+  ['cut', 'sell'],                                       // 9 card
+  ['cut', 'but'], ['cue', 'sorry', 's10_b1'], ['cue', 'nobody', 's10_b2'], // 10 chat
+  ['cut', 'they'],                                       // 11 still
+  ['cut', 'so'], ['cue', 'aired', 's12_text'],           // 12 screen on
+  ['cut', 'and'], ['cue', 'million', 's13_land'],        // 13 counter
+  ['cut', 'in'],                                         // 14 100 days
+  ['cut', 'would'], ['cue', 'job', 's15_text'],          // 15 your job
+  ['cut', 'for'], ['cue', 'idea', 's16_text'],           // 16 one idea
 ];
 
 const run = (cmd, args) => {
@@ -47,14 +58,16 @@ for (const [kind, w, name] of EVENTS) {
 // Voice ends where the last silence begins (or at the last word's end).
 const lastWordEnd = words[words.length - 1].end;
 const voiceEnd = Math.max(lastWordEnd, silStarts.filter((x) => x > lastWordEnd - 0.5).pop() ?? lastWordEnd);
-const holdEnd = Math.round((voiceEnd + 1.0) * FPS); // hold "Risk it?" 1 s after the last word
-const total = holdEnd + 26; // then the rim light returns for the loop
+// Shot 17 "Risk it?" starts just after the voice ends, holds 1 s, then the rim returns.
+starts.push(Math.round((voiceEnd + 0.1) * FPS));
+const holdEnd = starts[starts.length - 1] + 9 + FPS;
+const total = holdEnd + 26;
 
 const audio = {
   voice: existsSync('public/voiceover.mp3'),
   music: existsSync('public/music.mp3'),
   sfx: Object.fromEntries(
-    ['rim', 'low-hit', 'tick', 'light-on', 'card-land', 'message', 'screen-on', 'counter', 'rim-return']
+    ['rim', 'low-hit', 'tick', 'lift', 'light-on', 'card-land', 'message', 'screen-on', 'counter', 'tip', 'glow', 'rim-return']
       .map((n) => [n, existsSync(`public/sfx/${n}.mp3`)]),
   ),
 };

@@ -4,7 +4,7 @@ import {COLORS, TYPE} from '../config';
 import {Line, Stage} from '../primitives';
 import {RIM, RimBox} from '../RimBox';
 
-export const Shot01: React.FC = () => {
+export const S01: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <Stage bg="black">

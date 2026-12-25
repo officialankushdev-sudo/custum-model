@@ -1,27 +1,39 @@
 {
  "starts": [
   0,
+  48,
   83,
   142,
+  179,
   216,
+  251,
   292,
+  337,
   374,
   473,
   527,
   556,
-  716
+  652,
+  716,
+  746,
+  781
  ],
  "cues": {
-  "s3_text": 3,
-  "s4_text": 38,
-  "s5_text": 45,
-  "s6_bubble": 40,
-  "s8_text": 16,
-  "s9_sub": 96,
-  "s10_text": 8
+  "s4_text": 3,
+  "s5_text": 14,
+  "s5_lift": 27,
+  "s6_text": 11,
+  "s7_text": 3,
+  "s8_text": 11,
+  "s10_b1": 40,
+  "s10_b2": 62,
+  "s12_text": 16,
+  "s13_land": 61,
+  "s15_text": 22,
+  "s16_text": 17
  },
- "holdEnd": 808,
- "total": 834,
+ "holdEnd": 820,
+ "total": 846,
  "voiceDur": 26.200813,
  "audio": {
   "voice": true,
@@ -30,11 +42,14 @@
    "rim": false,
    "low-hit": false,
    "tick": false,
+   "lift": false,
    "light-on": false,
    "card-land": false,
    "message": false,
    "screen-on": false,
    "counter": false,
+   "tip": false,
+   "glow": false,
    "rim-return": false
   }
  }
